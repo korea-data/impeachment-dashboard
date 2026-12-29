@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/impeachment-dashboard/external_muse_schema.json",
+  "title": "external_muse.json 레코드 스키마 (외부 AI 보강용)",
+  "description": "data/external_muse.json 은 이 스키마를 따르는 '레코드 배열'이다. build_site.py 가 universities.json 과 id 기준으로 자동 병합한다. 이미 총회의결 행이 있는 대학의 반대 방향(찬성·파면 촉구) 기록은 충돌하지 않는 id(예: yonsei-petition, ewha-petition, hufs-petition, konkuk-petition, snu-declaration, donga-petition)를 쓴다. 수치·URL·날짜를 지어내지 말고 모르면 null 로 둔다. '찬성'은 반드시 어느 안건에 대한 찬성인지 stance_label 에 적는다.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "name", "region", "stage", "stance_label", "date", "sources"],
+    "properties": {
+      "id": {"type": "string", "description": "고유 슬러그. universities.json 의 기존 id 와 겹치지 않게 한다(겹치면 새 행이 추가되지 않고 기존 행을 보강한다)."},
+      "name": {"type": "string", "description": "대학 정식 이름(예: 연세대학교)"},
+      "campus": {"type": ["string", "null"], "description": "캠퍼스 구분(예: 서울캠퍼스, 글로벌캠퍼스). 없으면 null"},
+      "region": {"type": "string", "enum": ["서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원", "충북", "충남", "전북", "전남", "경북", "경남", "제주"]},
+      "stage": {"type": "string", "enum": ["총회의결", "의견취합", "시국선언", "연서명", "미진행"]},
+      "stance_label": {"type": "string", "description": "안건명·상태의 중립적 표기(예: '탄핵 찬성·파면 촉구 연서명 진행', '탄핵소추 규탄 결의안 학생총회 표결 전')"},
+      "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}( \\d{2}:\\d{2})?$", "description": "YYYY-MM-DD 또는 YYYY-MM-DD HH:MM (시각 미확인 시 날짜만)"},
+      "order_rank": {"type": ["integer", "null"], "description": "총회의결 순서(1부터). 해당 없으면 null 또는 생략"},
+      "votes": {
+        "type": ["object", "null"],
+        "description": "표결 수치가 확인된 경우에만. 없으면 null",
+        "properties": {
+          "total": {"type": ["integer", "null"]},
+          "quorum": {"type": ["integer", "null"]},
+          "for": {"type": ["integer", "null"]},
+          "against": {"type": ["integer", "null"]},
+          "abstain": {"type": ["integer", "null"]},
+          "invalid": {"type": ["integer", "null"]},
+          "for_pct": {"type": ["number", "null"]},
+          "agenda": {"type": ["string", "null"], "description": "표결에 올린 정확한 안건명"}
+        }
+      },
+      "survey": {
+        "type": ["object", "null"],
+        "description": "설문·연서명 인원 등 부가 수치. 없으면 null",
+        "properties": {
+          "participants": {"type": ["integer", "null"]},
+          "summary": {"type": ["string", "null"]},
+          "url": {"type": ["string", "null"], "format": "uri"}
+        }
+      },
+      "has_counter_movement": {"type": "boolean", "default": false},
+      "counter_note": {"type": ["string", "null"]},
+      "notes": {"type": ["string", "null"]},
+      "sources": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": ["label", "url", "type"],
+          "properties": {
+            "label": {"type": "string"},
+            "url": {"type": "string", "pattern": "^https?://"},
+            "type": {"type": "string", "enum": ["instagram", "news", "survey", "aggregator"]}
+          }
+        }
+      },
+      "last_checked": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "default": "2026-12-28"},
+      "side": {"type": "string", "enum": ["비판·우려", "찬성·촉구", "기타·절차"], "description": "생략하면 stance_label 키워드로 빌드가 분류"}
+    }
+  },
+  "examples": [
+    {
+      "id": "example-univ-petition",
+      "name": "예시대학교",
+      "campus": null,
+      "region": "서울",
+      "stage": "연서명",
+      "stance_label": "탄핵 찬성·파면 촉구 연서명 진행",
+      "date": "2026-12-24",
+      "survey": {"participants": null, "summary": "재학생·동문 대상 파면 촉구 연서명 진행 보도"},
+      "sources": [
+        {"label": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261224060700004", "type": "news"}
+      ],
+      "last_checked": "2026-12-28"
+    }
+  ],
+  "example_empty_template": {
+    "id": "",
+    "name": "",
+    "campus": null,
+    "region": "",
+    "stage": "",
+    "stance_label": "",
+    "date": "",
+    "survey": null,
+    "sources": [
+      {"label": "", "url": "", "type": "news"}
+    ],
+    "last_checked": "2026-12-28"
+  }
+}

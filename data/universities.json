@@ -1,0 +1,6806 @@
+{
+ "meta": {
+  "title": "조희대 대법원장 탄핵소추 관련 대학별 현황판 v1",
+  "slug": "impeachment-dashboard",
+  "version": "1.0.0",
+  "last_checked": "2026-12-28",
+  "last_checked_note": "R.I.P Korea 학생총회 표결·일정·진행 현황 2026-12-28 08:44 KST 확인 · 대학시국선언지도 2026-12-28 08:25 KST 갱신 · R.I.P Korea 시국선언문 아카이브 2026-12-28 09:56 KST 확인",
+  "disclaimer": "본 페이지는 공개된 공식 인스타그램·언론 보도·대학별 집계를 정리한 아카이브이며 특정 입장을 지지하지 않습니다.",
+  "neutrality_note": "‘찬성’은 각 대학이 표결에 올린 안건(예: 탄핵소추 규탄 결의안, 입장문, 반대 입장 표명안)에 대한 찬성표를 뜻하며, 탄핵소추 자체에 대한 찬성이 아닙니다. 같은 대학 안에서도 총회 표결과 별개로 탄핵 찬성·파면 촉구 연서명·시국선언이 병존할 수 있으므로, 각 기록의 안건명(stance_label)과 출처를 함께 확인하세요.",
+  "limits": "표결 수치는 해당 학생총회에 참여한 학생들의 의사이며 전체 재학생 또는 전체 대학생의 입장을 대표하지 않습니다. 확인되지 않은 수치는 null(미확인)로 두었고, 출처에 없는 값은 지어내지 않았습니다. 개인 명의 시국선언은 대학의 공식 입장이 아닙니다.",
+  "primary_sources": [
+   {
+    "label": "R.I.P Korea · 조희대 대법원장 탄핵 관련 대학 시국선언문 원문 (2026-12-28 08:44 확인)",
+    "url": "https://ripkorea.com/statements/",
+    "type": "aggregator"
+   },
+   {
+    "label": "대학시국선언지도 (2026-12-28 08:25 갱신)",
+    "url": "https://desinger-leejunwon.github.io/campus-declaration-map-2026/",
+    "type": "aggregator"
+   },
+   {
+    "label": "연합뉴스 · 대학가 '曺탄핵 찬성' 목소리도 (2026-12-24)",
+    "url": "https://www.yna.co.kr/view/AKR20261224060700004",
+    "type": "news"
+   },
+   {
+    "label": "노컷뉴스 · 전국 145개 대학서 시국선언 328건 (2026-12-21)",
+    "url": "https://www.nocutnews.co.kr/news/6624519",
+    "type": "news"
+   }
+  ],
+  "stage_order": [
+   "총회의결",
+   "시국선언",
+   "연서명",
+   "의견취합",
+   "미진행"
+  ]
+ },
+ "regions": [
+  {
+   "name": "서울",
+   "code": "seoul",
+   "full": "서울특별시",
+   "x": 1.5,
+   "y": 0.866
+  },
+  {
+   "name": "부산",
+   "code": "busan",
+   "full": "부산광역시",
+   "x": 4.0,
+   "y": 3.464
+  },
+  {
+   "name": "대구",
+   "code": "daegu",
+   "full": "대구광역시",
+   "x": 4.0,
+   "y": 1.732
+  },
+  {
+   "name": "인천",
+   "code": "incheon",
+   "full": "인천광역시",
+   "x": 0.5,
+   "y": 0.866
+  },
+  {
+   "name": "광주",
+   "code": "gwangju",
+   "full": "광주광역시",
+   "x": 2.0,
+   "y": 3.464
+  },
+  {
+   "name": "대전",
+   "code": "daejeon",
+   "full": "대전광역시",
+   "x": 3.0,
+   "y": 1.732
+  },
+  {
+   "name": "울산",
+   "code": "ulsan",
+   "full": "울산광역시",
+   "x": 4.5,
+   "y": 2.598
+  },
+  {
+   "name": "세종",
+   "code": "sejong",
+   "full": "세종특별자치시",
+   "x": 2.0,
+   "y": 1.732
+  },
+  {
+   "name": "경기",
+   "code": "gyeonggi",
+   "full": "경기도",
+   "x": 1.0,
+   "y": 0.0
+  },
+  {
+   "name": "강원",
+   "code": "gangwon",
+   "full": "강원특별자치도",
+   "x": 2.0,
+   "y": 0.0
+  },
+  {
+   "name": "충북",
+   "code": "chungbuk",
+   "full": "충청북도",
+   "x": 2.5,
+   "y": 0.866
+  },
+  {
+   "name": "충남",
+   "code": "chungnam",
+   "full": "충청남도",
+   "x": 1.0,
+   "y": 1.732
+  },
+  {
+   "name": "전북",
+   "code": "jeonbuk",
+   "full": "전북특별자치도",
+   "x": 1.5,
+   "y": 2.598
+  },
+  {
+   "name": "전남",
+   "code": "jeonnam",
+   "full": "전라남도",
+   "x": 2.5,
+   "y": 2.598
+  },
+  {
+   "name": "경북",
+   "code": "gyeongbuk",
+   "full": "경상북도",
+   "x": 3.5,
+   "y": 0.866
+  },
+  {
+   "name": "경남",
+   "code": "gyeongnam",
+   "full": "경상남도",
+   "x": 3.5,
+   "y": 2.598
+  },
+  {
+   "name": "제주",
+   "code": "jeju",
+   "full": "제주특별자치도",
+   "x": 0.85,
+   "y": 4.35
+  }
+ ],
+ "universities": [
+  {
+   "id": "ut",
+   "name": "국립한국교통대학교",
+   "campus": "의왕캠퍼스",
+   "region": "경기",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-28 00:42",
+   "order_rank": 29,
+   "votes": {
+    "total": 429,
+    "quorum": null,
+    "for": 406,
+    "against": 0,
+    "abstain": 23,
+    "invalid": null,
+    "for_pct": 94.6,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "후속 행동 중앙운영위원회 위임안",
+     "total": null,
+     "for": 403,
+     "against": 5,
+     "abstain": 26,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "의왕캠퍼스 운동장에서 열린 총회. 1시 6분경 후속 행동 위임안도 가결.",
+   "sources": [
+    {
+     "label": "뉴시스 표결 보도",
+     "url": "https://nwww.newsis.com/view/NISX20261228_0003925033",
+     "type": "news"
+    },
+    {
+     "label": "레일플러스 현장 중계",
+     "url": "https://www.youtube.com/watch?v=S13a6i6g8dw",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhU3kkmMvh5/",
+     "type": "instagram"
+    },
+    {
+     "label": "시국 투데이 안건별 집계",
+     "url": "https://siguk-today.com/schools/ut/",
+     "type": "aggregator"
+    },
+    {
+     "label": "연합뉴스 변경 일정",
+     "url": "https://www.yna.co.kr/view/AKR20261224171600064",
+     "type": "news"
+    },
+    {
+     "label": "학생총회 현황표",
+     "url": "https://krassemble.org/ut",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "korea-sejong",
+   "name": "고려대학교",
+   "campus": "세종캠퍼스",
+   "region": "세종",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-27 22:21",
+   "order_rank": 27,
+   "votes": {
+    "total": 689,
+    "quorum": null,
+    "for": 678,
+    "against": 2,
+    "abstain": 9,
+    "invalid": null,
+    "for_pct": 98.4,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "후속 행동 중앙운영위원회 위임안",
+     "total": null,
+     "for": 635,
+     "against": 7,
+     "abstain": 8,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "세종캠퍼스 테니스장에서 21시 16분 개회.",
+   "sources": [
+    {
+     "label": "시국 투데이 표결 집계",
+     "url": "https://siguk-today.com/schools/korea-sejong/",
+     "type": "aggregator"
+    },
+    {
+     "label": "KDBS 중계",
+     "url": "https://www.youtube.com/watch?v=BplqIu6uk7g",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 안건·의결 요건",
+     "url": "https://www.instagram.com/p/DhanJOQmL14/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "donga",
+   "name": "동아대학교",
+   "campus": "승학캠퍼스",
+   "region": "부산",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-27 22:00",
+   "order_rank": 26,
+   "votes": {
+    "total": 1709,
+    "quorum": null,
+    "for": 1695,
+    "against": 5,
+    "abstain": 9,
+    "invalid": null,
+    "for_pct": 99.2,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": 99.18
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "후속 조치 총학생회 위임안",
+     "total": null,
+     "for": null,
+     "against": null,
+     "abstain": null,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": true,
+   "counter_note": "졸업생 중심 탄핵 찬성 시국선언 온라인 연명 모집(12/26, 문화일보). 총회에서 반대 5표·기권 9표.",
+   "notes": "승학캠퍼스 뉴턴공원 일대에서 개최. 후속 조치를 총학생회에 위임하는 안건도 가결.",
+   "sources": [
+    {
+     "label": "동아대학보 의결 결과",
+     "url": "https://www.instagram.com/p/DhdFnqAmbkQ/",
+     "type": "instagram"
+    },
+    {
+     "label": "뉴스1 표결 집계",
+     "url": "https://www.news1.kr/local/busan-gyeongnam/6399638",
+     "type": "news"
+    },
+    {
+     "label": "동아대 방송국 중계",
+     "url": "https://www.youtube.com/watch?v=yOPtWIteMtA",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "bible",
+   "name": "한국성서대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-27 20:19",
+   "order_rank": 25,
+   "votes": {
+    "total": 99,
+    "quorum": null,
+    "for": 87,
+    "against": 10,
+    "abstain": 1,
+    "invalid": 1,
+    "for_pct": 87.9,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": 87.88
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "후속 조치 총학생회 운영위원회 위임안",
+     "total": null,
+     "for": 97,
+     "against": 4,
+     "abstain": 3,
+     "invalid": 1,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": null,
+   "sources": [
+    {
+     "label": "총학생회 의결 결과",
+     "url": "https://www.instagram.com/p/DhdBTpikqU9/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 중계",
+     "url": "https://www.youtube.com/watch?v=Qj78qKYixJ0",
+     "type": "news"
+    },
+    {
+     "label": "안건별 표결 시각",
+     "url": "https://siguk-today.com/schools/bible/",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "handong",
+   "name": "한동대학교",
+   "campus": null,
+   "region": "경북",
+   "stage": "총회의결",
+   "stance_label": "대법원장 탄핵소추안 가결 규탄 결의안 가결",
+   "date": "2026-12-27",
+   "order_rank": 28,
+   "votes": {
+    "total": 807,
+    "quorum": null,
+    "for": 753,
+    "against": 9,
+    "abstain": 45,
+    "invalid": null,
+    "for_pct": 93.3,
+    "agenda": "대법원장 탄핵소추안 가결 규탄 결의안",
+    "for_pct_source": 93.31
+   },
+   "attendance": 807,
+   "sub_motions": [
+    {
+     "agenda": "후속 행동 중앙운영위원회 위임안",
+     "total": 721,
+     "for": 611,
+     "against": 36,
+     "abstain": 74,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": {
+    "participants": null,
+    "summary": "12월 28일 23시 59분까지 회원 대상 성명문 내용·후속 행동 의견 수렴",
+    "url": "https://forms.gle/THPpdCv3LNHTbSmB6"
+   },
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "두 안건 모두 투표하지 않은 출석자를 기권에 포함. 총학생회는 28일 23시 59분까지 성명문·후속 행동 의견을 받음.",
+   "sources": [
+    {
+     "label": "총학생회 의결·후속 설문 안내",
+     "url": "https://www.instagram.com/p/DhdD55QI4VD/",
+     "type": "instagram"
+    },
+    {
+     "label": "후속 의견 설문 · 학교 계정",
+     "url": "https://forms.gle/THPpdCv3LNHTbSmB6",
+     "type": "survey"
+    },
+    {
+     "label": "시국 투데이 표결 집계",
+     "url": "https://siguk-today.com/schools/handong/",
+     "type": "aggregator"
+    },
+    {
+     "label": "총학생회 중계",
+     "url": "https://www.youtube.com/watch?v=C59HRd0pTB0",
+     "type": "news"
+    },
+    {
+     "label": "소집 공고",
+     "url": "https://www.instagram.com/p/DhUyHleji17/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "dgist",
+   "name": "대구경북과학기술원(DGIST)",
+   "campus": null,
+   "region": "대구",
+   "stage": "총회의결",
+   "stance_label": "대법원장 탄핵소추안 규탄 결의안 가결",
+   "date": "2026-12-27 01:55",
+   "order_rank": 24,
+   "votes": {
+    "total": 406,
+    "quorum": 393,
+    "for": 371,
+    "against": 12,
+    "abstain": 23,
+    "invalid": null,
+    "for_pct": 91.4,
+    "agenda": "대법원장 탄핵소추안 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": 417,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "재석 417명 중 406명 투표. 27일 0시 57분 현장 63명·온라인 332명(총 395명)으로 개회 정족수 393명 충족.",
+   "sources": [
+    {
+     "label": "연합뉴스 표결 보도",
+     "url": "https://www.yna.co.kr/view/AKR20261227002600053",
+     "type": "news"
+    },
+    {
+     "label": "매일신문 찬반 집계",
+     "url": "https://www.imaeil.com/page/view/2026122701272992009",
+     "type": "news"
+    },
+    {
+     "label": "중앙운영위원회 개의 안내",
+     "url": "https://www.instagram.com/p/DhawBlJxyGZ/",
+     "type": "instagram"
+    },
+    {
+     "label": "중앙운영위원회 23시 집계",
+     "url": "https://www.instagram.com/p/DhahcjuxIMI/",
+     "type": "instagram"
+    },
+    {
+     "label": "중앙운영위원회 20시 집계",
+     "url": "https://www.instagram.com/p/DhaM3kERdpW/",
+     "type": "instagram"
+    },
+    {
+     "label": "DGIST 학생총회 중계",
+     "url": "https://www.youtube.com/watch?v=9_RWfY2IMKQ",
+     "type": "news"
+    },
+    {
+     "label": "26일 총학생회 안내",
+     "url": "https://www.instagram.com/p/DhZyJ_hFucv/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhWlhGDiI-K/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "dongguk",
+   "name": "동국대학교",
+   "campus": "서울캠퍼스",
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "대법원장 탄핵소추안 가결 규탄 총노선 결의",
+   "date": "2026-12-26",
+   "order_rank": 23,
+   "votes": {
+    "total": 1746,
+    "quorum": null,
+    "for": 1703,
+    "against": 13,
+    "abstain": 30,
+    "invalid": null,
+    "for_pct": 97.5,
+    "agenda": "대법원장 탄핵소추안 가결 규탄 총노선 결의",
+    "for_pct_source": null
+   },
+   "attendance": 1301,
+   "sub_motions": [
+    {
+     "agenda": "제58·59대 운영위원회 후속 대응 위임(제2안)",
+     "total": null,
+     "for": 1516,
+     "against": 11,
+     "abstain": 44,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "26일 22시 20분 만해광장에서 1,301명 참석해 개회.",
+   "sources": [
+    {
+     "label": "DUBS 제1안 결과",
+     "url": "https://www.instagram.com/p/Dhav-uRuAb-/",
+     "type": "instagram"
+    },
+    {
+     "label": "DUBS 제2안 결과",
+     "url": "https://www.instagram.com/p/DhawSj1OdFX/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 23시 집계",
+     "url": "https://www.instagram.com/p/Dhahlwly-rK/",
+     "type": "instagram"
+    },
+    {
+     "label": "22시 20분 정족수 충족",
+     "url": "https://www.instagram.com/p/Dhaczk7S0Dq/",
+     "type": "instagram"
+    },
+    {
+     "label": "뉴스1 개회 보도",
+     "url": "https://www.news1.kr/society/incident-accident/6399185",
+     "type": "news"
+    },
+    {
+     "label": "DUBS 학생총회 중계",
+     "url": "https://www.youtube.com/watch?v=G2MnTsdNmfE",
+     "type": "news"
+    },
+    {
+     "label": "현장 안내·출석 현황",
+     "url": "https://dgu1906.kr/",
+     "type": "aggregator"
+    },
+    {
+     "label": "DUBS 생중계 안내",
+     "url": "https://www.instagram.com/p/DhXYW98OwBQ/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 공고·일자 선정 이유",
+     "url": "https://www.instagram.com/donggukstuco/p/DhPy7dVkltn/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "jejunu",
+   "name": "제주대학교",
+   "campus": null,
+   "region": "제주",
+   "stage": "총회의결",
+   "stance_label": "대법원장 탄핵소추 규탄 결의문 가결",
+   "date": "2026-12-24 05:06",
+   "order_rank": 22,
+   "votes": {
+    "total": 564,
+    "quorum": null,
+    "for": 559,
+    "against": 0,
+    "abstain": 5,
+    "invalid": null,
+    "for_pct": 99.1,
+    "agenda": "대법원장 탄핵소추 규탄 결의문(수정안)",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "23일 1호 입장 결의안",
+     "total": null,
+     "for": 479,
+     "against": 6,
+     "abstain": 6,
+     "invalid": null,
+     "result": "가결"
+    },
+    {
+     "agenda": "23일 2호 후속 행동 위임안",
+     "total": null,
+     "for": 17,
+     "against": 404,
+     "abstain": 55,
+     "invalid": null,
+     "result": "부결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "23일 1호 안건 가결·2호 안건 부결 후, 24일 새벽 다시 열린 총회에서 규탄을 명시한 수정 결의문을 559표로 가결. 이후 총학생회장 탄핵 절차 등 별도 안건이 논의됐고 비공식 현황표 기준 25일 4시 49분까지 재개를 위한 정족수를 모으는 중이었음(회칙상 효력 미확인).",
+   "sources": [
+    {
+     "label": "총학생회 출석 안내",
+     "url": "https://www.instagram.com/p/DhVDfcTxCca/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 표결 결과",
+     "url": "https://www.instagram.com/jnu_dream_2026/p/DhTuBJwE0dz/",
+     "type": "instagram"
+    },
+    {
+     "label": "결의문 원문",
+     "url": "https://ripkorea.com/statements/assets/jeju-assembly-dec24-original.jpg",
+     "type": "aggregator"
+    },
+    {
+     "label": "제주의소리 표결 결과·결의문 전문",
+     "url": "https://www.jejusori.net/news/articleView.html?idxno=509606",
+     "type": "news"
+    },
+    {
+     "label": "정회·재개 시각 안내 영상",
+     "url": "https://www.youtube.com/watch?v=6_gsCLEKmeE&t=15173s",
+     "type": "news"
+    },
+    {
+     "label": "한겨레 의결 보도",
+     "url": "https://www.hani.co.kr/arti/area/jeju/1293450.html",
+     "type": "news"
+    },
+    {
+     "label": "연합뉴스 1·2호 집계",
+     "url": "https://www.yna.co.kr/view/AKR20261223180700056",
+     "type": "news"
+    },
+    {
+     "label": "안건별 진행 기록",
+     "url": "https://krassemble.org/jejunu",
+     "type": "aggregator"
+    },
+    {
+     "label": "제주대 JEBS 중계",
+     "url": "https://www.youtube.com/watch?v=q7KGcmnhw_c",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "postech",
+   "name": "포항공과대학교(POSTECH)",
+   "campus": null,
+   "region": "경북",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-24 02:38",
+   "order_rank": 21,
+   "votes": {
+    "total": 639,
+    "quorum": null,
+    "for": 624,
+    "against": 2,
+    "abstain": 13,
+    "invalid": null,
+    "for_pct": 97.7,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": 704,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "재석 704명 중 639명 투표. 재석 인원 기준 찬성률은 88.6%.",
+   "sources": [
+    {
+     "label": "경북도민일보 표결 결과",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=735268",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "kyonggi",
+   "name": "경기대학교",
+   "campus": "수원·서울캠퍼스 공동",
+   "region": "경기",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추에 대한 학생 입장 결정안 가결",
+   "date": "2026-12-24 01:10",
+   "order_rank": 20,
+   "votes": {
+    "total": 1452,
+    "quorum": 1251,
+    "for": 1407,
+    "against": null,
+    "abstain": null,
+    "invalid": null,
+    "for_pct": 96.9,
+    "agenda": "탄핵소추에 대한 학생 입장 결정안",
+    "for_pct_source": null
+   },
+   "attendance": 1420,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "수원·서울캠퍼스 공동 총회. 1,420명 참석으로 정족수 1,251명 초과. 반대·기권 표 수는 출처에 없음(미확인).",
+   "sources": [
+    {
+     "label": "연합뉴스 표결 결과",
+     "url": "https://www.yna.co.kr/view/AKR20261223176951061",
+     "type": "news"
+    },
+    {
+     "label": "연합뉴스TV 보도",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261224015628jrY",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "jnu",
+   "name": "전남대학교",
+   "campus": "광주캠퍼스",
+   "region": "광주",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 반대 입장 표명안 가결",
+   "date": "2026-12-24 00:40",
+   "order_rank": 19,
+   "votes": {
+    "total": 2103,
+    "quorum": null,
+    "for": 1914,
+    "against": 29,
+    "abstain": 97,
+    "invalid": 63,
+    "for_pct": 91.0,
+    "agenda": "탄핵소추 반대 입장 표명안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": true,
+   "counter_note": "12/16 재학생·교수·직원·동문 100여 명의 파면 촉구 시국선언 발표(뉴저널리스트투데이 12/21). 총회에서 반대 29표·무효 63표.",
+   "notes": null,
+   "sources": [
+    {
+     "label": "뉴스핌 표결 결과",
+     "url": "https://www.newspim.com/news/view/20261224000005",
+     "type": "news"
+    },
+    {
+     "label": "연합뉴스 보도",
+     "url": "https://www.yna.co.kr/view/AKR20261223179951054",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "ssu",
+   "name": "숭실대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23 23:10",
+   "order_rank": 18,
+   "votes": {
+    "total": 1731,
+    "quorum": null,
+    "for": 1698,
+    "against": 0,
+    "abstain": 33,
+    "invalid": null,
+    "for_pct": 98.1,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": null,
+   "sources": [
+    {
+     "label": "연합뉴스 표결 결과",
+     "url": "https://www.yna.co.kr/view/AKR20261223087853004",
+     "type": "news"
+    },
+    {
+     "label": "데일리안 보도",
+     "url": "https://www.dailian.co.kr/news/view/1731450/?sc=Naver",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "skku",
+   "name": "성균관대학교",
+   "campus": "인문사회·자연과학 캠퍼스 연석",
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23 22:08",
+   "order_rank": 17,
+   "votes": {
+    "total": 2189,
+    "quorum": null,
+    "for": 2114,
+    "against": 14,
+    "abstain": 61,
+    "invalid": null,
+    "for_pct": 96.6,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "인문사회과학캠퍼스와 자연과학캠퍼스가 함께 연석전체학생총회를 개최.",
+   "sources": [
+    {
+     "label": "연합뉴스 표결 결과",
+     "url": "https://www.yna.co.kr/view/AKR20261223087853004",
+     "type": "news"
+    },
+    {
+     "label": "뉴스1 현장 보도",
+     "url": "https://www.news1.kr/society/incident-accident/6397258",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "ajou",
+   "name": "아주대학교",
+   "campus": null,
+   "region": "경기",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23 21:40",
+   "order_rank": 14,
+   "votes": {
+    "total": 1169,
+    "quorum": null,
+    "for": 1150,
+    "against": null,
+    "abstain": null,
+    "invalid": null,
+    "for_pct": 98.4,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "후속 조치 중앙운영위원회 위임(2호 안건)",
+     "total": null,
+     "for": null,
+     "against": null,
+     "abstain": null,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "2호 안건도 과반 찬성으로 가결. 반대·기권 표 수는 출처에 없음(미확인).",
+   "sources": [
+    {
+     "label": "연합뉴스 표결 결과",
+     "url": "https://www.yna.co.kr/view/AKR20261223176951061",
+     "type": "news"
+    },
+    {
+     "label": "연합뉴스TV 보도",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261224015628jrY",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "konkuk",
+   "name": "건국대학교",
+   "campus": "서울캠퍼스",
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23",
+   "order_rank": 15,
+   "votes": {
+    "total": 1965,
+    "quorum": null,
+    "for": 1926,
+    "against": 4,
+    "abstain": 35,
+    "invalid": null,
+    "for_pct": 98.0,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": true,
+   "counter_note": "탄핵 찬성·파면 촉구 연서명 진행(12/13 시작, 12/21 기준 142명). 총회에서 반대 4표·기권 35표.",
+   "notes": "오후 9시경 서울캠퍼스 노천극장에서 개회. 표결 확정 시각은 출처에 없음.",
+   "sources": [
+    {
+     "label": "연합뉴스 표결 결과",
+     "url": "https://www.yna.co.kr/view/AKR20261223087853004",
+     "type": "news"
+    },
+    {
+     "label": "데일리안 보도",
+     "url": "https://www.dailian.co.kr/news/view/1731450/?sc=Naver",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "hyu",
+   "name": "한양대학교",
+   "campus": "서울캠퍼스",
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23 20:38",
+   "order_rank": 13,
+   "votes": {
+    "total": 1761,
+    "quorum": null,
+    "for": 1745,
+    "against": 4,
+    "abstain": 12,
+    "invalid": null,
+    "for_pct": 99.1,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "후속 행동 중앙운영위원회 위임안",
+     "total": 1619,
+     "for": 1579,
+     "against": 4,
+     "abstain": 36,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "서울캠퍼스 노천극장. 19일 18시 50분 기준 총회 소집 자필 연서명은 잠정 500명.",
+   "sources": [
+    {
+     "label": "비상대책위원회 의결 결과",
+     "url": "https://www.instagram.com/p/DhUvjc1EQi2/",
+     "type": "instagram"
+    },
+    {
+     "label": "연합뉴스 표결 결과",
+     "url": "https://www.yna.co.kr/view/AKR20261223087853004",
+     "type": "news"
+    },
+    {
+     "label": "뉴스1 현장 보도",
+     "url": "https://www.news1.kr/society/incident-accident/6397258",
+     "type": "news"
+    },
+    {
+     "label": "학생총회 소집 공고",
+     "url": "https://www.instagram.com/hy_stu/p/DhKqXXIO8rG/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "hufs",
+   "name": "한국외국어대학교",
+   "campus": "서울캠퍼스",
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23 16:15",
+   "order_rank": 12,
+   "votes": {
+    "total": 969,
+    "quorum": 903,
+    "for": 950,
+    "against": 4,
+    "abstain": 15,
+    "invalid": null,
+    "for_pct": 98.0,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": 1051,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": true,
+   "counter_note": "탄핵 찬성·파면 촉구 연서명 1차 결과 217명(12/22). 총회 표결에서 반대 4표·기권 15표.",
+   "notes": "개회 당시 참석자 1,051명(정족수 903명). 찬성률은 규탄안 표결에 참여한 969명 기준.",
+   "sources": [
+    {
+     "label": "한겨레 표결 결과",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1293389.html",
+     "type": "news"
+    },
+    {
+     "label": "MBC 보도",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002719_36918.html",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 성원 공지",
+     "url": "https://www.instagram.com/hufsstudent/p/DhR_FtToiQG/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "seoultech",
+   "name": "서울과학기술대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "중앙운영위원회 입장문 채택",
+   "date": "2026-12-23 14:32",
+   "order_rank": 11,
+   "votes": {
+    "total": 564,
+    "quorum": null,
+    "for": 562,
+    "against": 2,
+    "abstain": 0,
+    "invalid": null,
+    "for_pct": 99.6,
+    "agenda": "중앙운영위원회 입장문",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "국회에 탄핵소추의 사실관계와 법적 근거 공개를 요구하고 사법부 독립·헌법재판소의 공정한 심판을 촉구. 입장문에는 탄핵소추를 직접 규탄하는 표현은 없음.",
+   "sources": [
+    {
+     "label": "연합뉴스 안건 내용",
+     "url": "https://www.yna.co.kr/view/AKR20261223087852004",
+     "type": "news"
+    },
+    {
+     "label": "뉴시스 표결 집계",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921357",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "uos",
+   "name": "서울시립대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23 12:26",
+   "order_rank": 10,
+   "votes": {
+    "total": 1975,
+    "quorum": null,
+    "for": 1935,
+    "against": 27,
+    "abstain": 13,
+    "invalid": null,
+    "for_pct": 98.0,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "서면 투표 찬성 1,422·반대 25·기권 5, 현장 투표 찬성 513·반대 2·기권 8. 총학생회 집계에 따라 수치 정정.",
+   "sources": [
+    {
+     "label": "연합뉴스 갱신 집계",
+     "url": "https://www.yna.co.kr/view/AKR20261223087852004",
+     "type": "news"
+    },
+    {
+     "label": "아시아경제 표결 결과",
+     "url": "https://view.asiae.co.kr/article/2026122315314377160",
+     "type": "news"
+    },
+    {
+     "label": "JBS 총회 영상",
+     "url": "https://www.youtube.com/watch?v=4cCg3GZdPG0",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "ewha",
+   "name": "이화여자대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23 04:30",
+   "order_rank": 9,
+   "votes": {
+    "total": 1540,
+    "quorum": 1485,
+    "for": 1312,
+    "against": 111,
+    "abstain": 117,
+    "invalid": null,
+    "for_pct": 85.2,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": 1540,
+   "sub_motions": [
+    {
+     "agenda": "후속 대응 중앙운영위원회 위임안",
+     "total": 1528,
+     "for": 1426,
+     "against": 28,
+     "abstain": 74,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": true,
+   "counter_note": "탄핵 찬성·파면 촉구 연서명 진행(12/17 시작, 12/27 기준 약 700명 보도). 18일 학내 공론장, 총회에서 반대 111표·기권 117표.",
+   "notes": "정회 후 정족수를 다시 채워 03:44 속개, 규탄안을 정식 안건으로 올린 뒤 표결. 연합뉴스 보도: 안건 상정 찬성 1,473/1,517(97.1%), 찬반 양측에 동등한 발언 기회 부여. 18일 학내 공론장 개최.",
+   "sources": [
+    {
+     "label": "중앙운영위원회 표결 결과",
+     "url": "https://www.instagram.com/ewha_studentcouncil58/p/DhRJp7ImlI8/",
+     "type": "instagram"
+    },
+    {
+     "label": "뉴스1 표결 결과",
+     "url": "https://www.news1.kr/society/incident-accident/6395802",
+     "type": "news"
+    },
+    {
+     "label": "중앙운영위원회 속회 공지",
+     "url": "https://www.instagram.com/ewha_studentcouncil58/p/DhQvQ3NxSNx/",
+     "type": "instagram"
+    },
+    {
+     "label": "EUBS 후속 안건 결과",
+     "url": "https://www.youtube.com/watch?v=tTA6fULR_5I&t=37451s",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "khu",
+   "name": "경희대학교",
+   "campus": "서울캠퍼스",
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23 01:29",
+   "order_rank": 8,
+   "votes": {
+    "total": 1982,
+    "quorum": null,
+    "for": 1977,
+    "against": 2,
+    "abstain": 3,
+    "invalid": null,
+    "for_pct": 99.7,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "후속 행동 중앙운영위원회 위임안",
+     "total": 1962,
+     "for": 1911,
+     "against": null,
+     "abstain": null,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "서울캠퍼스 노천극장에서 열린 학생총회 표결.",
+   "sources": [
+    {
+     "label": "뉴시스 후속 안건 보도",
+     "url": "https://www.newsis.com/view/NISX20261223_0003920213",
+     "type": "news"
+    },
+    {
+     "label": "뉴스1 표결 결과",
+     "url": "https://www.news1.kr/society/incident-accident/6395797",
+     "type": "news"
+    },
+    {
+     "label": "파이낸셜뉴스 현장 보도",
+     "url": "https://www.fnnews.com/news/202612230143129869",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 개회 공지",
+     "url": "https://www.instagram.com/khu_58_mate/p/DhQbGgnJawr/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "dankook",
+   "name": "단국대학교",
+   "campus": "죽전·천안캠퍼스 공동",
+   "region": "경기",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23",
+   "order_rank": 16,
+   "votes": {
+    "total": 3120,
+    "quorum": null,
+    "for": 3105,
+    "against": 2,
+    "abstain": 13,
+    "invalid": null,
+    "for_pct": 99.5,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": 3232,
+   "sub_motions": [
+    {
+     "agenda": "후속 행동 총학생회 위임안",
+     "total": null,
+     "for": 2829,
+     "against": 5,
+     "abstain": 11,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "죽전·천안캠퍼스 공동 학생총회에 총 3,232명 참석. 표결 확정 시각은 출처에 없음.",
+   "sources": [
+    {
+     "label": "2호 안건 찬성률",
+     "url": "https://www.youtube.com/watch?v=W0lzDmS-gpI&t=25042s",
+     "type": "news"
+    },
+    {
+     "label": "2호 안건 집계 기록",
+     "url": "https://www.fmkorea.com/10682460489",
+     "type": "aggregator"
+    },
+    {
+     "label": "뉴스1 표결 결과",
+     "url": "https://www.news1.kr/local/gyeonggi/6395799",
+     "type": "news"
+    },
+    {
+     "label": "소집 공고",
+     "url": "https://www.instagram.com/dku_loud/p/DhNI2J7qR6X/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "snu",
+   "name": "서울대학교",
+   "campus": "관악캠퍼스",
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-23 00:02",
+   "order_rank": 7,
+   "votes": {
+    "total": 2410,
+    "quorum": null,
+    "for": 2310,
+    "against": 31,
+    "abstain": 50,
+    "invalid": 19,
+    "for_pct": 95.9,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "2호 헌법재판소의 공정하고 신속한 심리 촉구",
+     "total": null,
+     "for": 1819,
+     "against": 41,
+     "abstain": 134,
+     "invalid": 77,
+     "result": "가결"
+    },
+    {
+     "agenda": "3호 후속 행동 위임",
+     "total": null,
+     "for": 2020,
+     "against": 21,
+     "abstain": 35,
+     "invalid": 66,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": true,
+   "counter_note": "12/13 총학생회 단과대학생회장연석회의 운영위원회 우려 성명, 12/14 '내란청산과 사법개혁을 바라는 전국 대학생 모임' 서울대지부의 탄핵 찬성·파면 촉구 시국선언, 같은 날 트루스포럼의 탄핵 반대 시국선언이 병존. 총회 표결에서 반대 31표·무효 19표.",
+   "notes": null,
+   "sources": [
+    {
+     "label": "연합뉴스 표결 결과",
+     "url": "https://www.yna.co.kr/view/AKR20261222181551004",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 출석 집계",
+     "url": "https://www.instagram.com/we__snu__2027/p/DhQSMgYSXGU/",
+     "type": "instagram"
+    },
+    {
+     "label": "2호 표결 발표",
+     "url": "https://www.youtube.com/watch?v=eA6AbTkSXPI&t=27098s",
+     "type": "news"
+    },
+    {
+     "label": "3호 표결 발표",
+     "url": "https://www.youtube.com/watch?v=eA6AbTkSXPI&t=33116s",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "sogang",
+   "name": "서강대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-22 23:42",
+   "order_rank": 6,
+   "votes": {
+    "total": 1053,
+    "quorum": null,
+    "for": 958,
+    "against": 5,
+    "abstain": 90,
+    "invalid": null,
+    "for_pct": 91.0,
+    "agenda": "탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "후속 대응 중앙운영위원회 위임안",
+     "total": null,
+     "for": 679,
+     "against": 1,
+     "abstain": 373,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": null,
+   "sources": [
+    {
+     "label": "연합뉴스 표결 결과",
+     "url": "https://www.yna.co.kr/view/AKR20261222181551004",
+     "type": "news"
+    },
+    {
+     "label": "서명·안건",
+     "url": "https://www.news1.kr/society/incident-accident/6393711",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "yonsei",
+   "name": "연세대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "대법원장 탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-22",
+   "order_rank": 4,
+   "votes": {
+    "total": 2780,
+    "quorum": 2710,
+    "for": 2714,
+    "against": 13,
+    "abstain": 53,
+    "invalid": null,
+    "for_pct": 97.6,
+    "agenda": "대법원장 탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": 3767,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": true,
+   "counter_note": "탄핵 찬성·파면 촉구 연서명 진행(약 300명, 한국일보 12/27). 같은 날 총회 표결에서 반대·기권 66표.",
+   "notes": "총학생회가 22일 02:23 공지한 개회 인원 3,767명(정족수 2,710명). 후속 대응은 총학생회 중앙비상대책위원회가 논의. 표결 확정 시각은 출처에 없음(대학시국선언지도는 00:40 개회로 기록).",
+   "sources": [
+    {
+     "label": "뉴시스 후속 대응",
+     "url": "https://nwww.newsis.com/view/NISX20261222_0003918419",
+     "type": "news"
+    },
+    {
+     "label": "헤럴드경제 표결 결과",
+     "url": "https://biz.heraldcorp.com/article/10976588",
+     "type": "news"
+    },
+    {
+     "label": "오마이뉴스 현장 보도",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296309",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 개회 공지",
+     "url": "https://www.instagram.com/yonsei_studentcouncil/p/DhOAgjzxSYy/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "pnu",
+   "name": "부산대학교",
+   "campus": null,
+   "region": "부산",
+   "stage": "총회의결",
+   "stance_label": "대법원장 탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-22",
+   "order_rank": 5,
+   "votes": {
+    "total": 3529,
+    "quorum": null,
+    "for": 3487,
+    "against": 14,
+    "abstain": 28,
+    "invalid": null,
+    "for_pct": 98.8,
+    "agenda": "대법원장 탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [
+    {
+     "agenda": "후속 대응 중앙운영위원회 위임안",
+     "total": 3433,
+     "for": 3368,
+     "against": 16,
+     "abstain": 49,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": true,
+   "counter_note": "12/17 재학생·동문·교수 파면 촉구 시국선언 및 연서명(하루 만에 120여 명)이 별도로 진행됨(뉴저널리스트투데이 12/21). 총회에서 반대 14표·기권 28표.",
+   "notes": "총학생회 의결 공고 기준. 표결 확정 시각은 출처에 없음.",
+   "sources": [
+    {
+     "label": "뉴스1 표결 결과",
+     "url": "https://www.news1.kr/local/busan-gyeongnam/6394422",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 의결 공고",
+     "url": "https://www.instagram.com/pnu_pass/p/DhOJ6HMGXCC/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 선언문 원문",
+     "url": "https://ripkorea.com/statements/#pnu-assembly-dec22",
+     "type": "aggregator"
+    },
+    {
+     "label": "뉴시스 종합",
+     "url": "https://www.newsis.com/view/NISX20261222_0003918410",
+     "type": "news"
+    },
+    {
+     "label": "부산일보 안건별 집계",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026122208165710871",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "cau-davinci",
+   "name": "중앙대학교",
+   "campus": "다빈치캠퍼스",
+   "region": "경기",
+   "stage": "총회의결",
+   "stance_label": "대법원장 탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-22 00:15",
+   "order_rank": 3,
+   "votes": {
+    "total": 546,
+    "quorum": 456,
+    "for": 531,
+    "against": 8,
+    "abstain": 7,
+    "invalid": null,
+    "for_pct": 97.3,
+    "agenda": "대법원장 탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": 516,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "21일 밤 11시가 지나 516명이 모여 개회 정족수 456명을 넘김. 22일 00:15경 가결.",
+   "sources": [
+    {
+     "label": "연합뉴스 개회·표결 시각",
+     "url": "https://www.yna.co.kr/view/AKR20261222002000061",
+     "type": "news"
+    },
+    {
+     "label": "매일신문 표결 결과",
+     "url": "https://www.imaeil.com/page/view/2026122123122207962",
+     "type": "news"
+    },
+    {
+     "label": "디지털타임스 보도",
+     "url": "https://www.dt.co.kr/article/12101809",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "cau",
+   "name": "중앙대학교",
+   "campus": "서울캠퍼스",
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "대법원장 탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-21",
+   "order_rank": 2,
+   "votes": {
+    "total": 2803,
+    "quorum": null,
+    "for": 2521,
+    "against": 7,
+    "abstain": 275,
+    "invalid": null,
+    "for_pct": 89.94,
+    "agenda": "대법원장 탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": 2803,
+   "sub_motions": [
+    {
+     "agenda": "후속 행동 중앙운영위원회 위임안(22일)",
+     "total": null,
+     "for": 2283,
+     "against": 4,
+     "abstain": 98,
+     "invalid": null,
+     "result": "가결"
+    }
+   ],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "참석 2,803명 중 찬성 2,521표(89.94%)·반대 7표·기권 275표. 표결 확정 시각은 출처에 없음.",
+   "sources": [
+    {
+     "label": "더팩트 표결 보도",
+     "url": "https://n.news.naver.com/article/629/0000564048",
+     "type": "news"
+    },
+    {
+     "label": "디지털타임스 보도",
+     "url": "https://www.dt.co.kr/article/12101809",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "korea",
+   "name": "고려대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "총회의결",
+   "stance_label": "대법원장 탄핵소추 규탄 결의안 가결",
+   "date": "2026-12-18",
+   "order_rank": 1,
+   "votes": {
+    "total": 2201,
+    "quorum": null,
+    "for": 2166,
+    "against": 9,
+    "abstain": 26,
+    "invalid": null,
+    "for_pct": 98.4,
+    "agenda": "대법원장 탄핵소추 규탄 결의안",
+    "for_pct_source": null
+   },
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "12월 18일 고려대 학생총회(첫 총회의결). 투표 2,201명 중 찬성 2,166·반대 9·기권 26.",
+   "sources": [
+    {
+     "label": "KUTV 다시보기",
+     "url": "https://www.youtube.com/watch?v=y66tYxay3q0",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 표결 집계 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "비판·우려"
+  },
+  {
+   "id": "cha-univ",
+   "name": "차의과학대학교",
+   "campus": null,
+   "region": "경기",
+   "stage": "미진행",
+   "stance_label": "총회 개회 무산(정족수 미달)",
+   "date": "2026-12-27 20:00",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "총학생회 비상대책위원회가 발표한 최종 참석 인원은 120명으로, 개회 정족수 735명에 미달했습니다. 총회 표결 없이 규탄 결의안을 전체학생대표자회의에 위임했습니다.",
+   "status_source_label": "개회 무산",
+   "sources": [
+    {
+     "label": "비상대책위원회 폐회 공지",
+     "url": "https://www.instagram.com/p/Dhc77syzRyY/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 시각·정족수 안내",
+     "url": "https://www.instagram.com/p/DhXqdfFk1vR/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "bnue",
+   "name": "부산교육대학교",
+   "campus": null,
+   "region": "부산",
+   "stage": "연서명",
+   "stance_label": "제2차 임시 전체학생총회 소집 연서명(12/29 22시 마감)",
+   "date": "2026-12-29",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "대법원장 탄핵소추안 가결에 대한 학생사회 입장을 논의하려면 전체 회원의 10분의 1 이상이 서명해야 합니다. 30일 17시 참빛극장에서 예정된 제1차 총회는 비상대책위원장 인준을 다룹니다. 1차 총회가 개회하지 못하면 서명 수와 관계없이 2차 총회도 열리지 않습니다. 2차 총회 일시는 미정입니다.",
+   "status_source_label": "소집 연서명",
+   "sources": [
+    {
+     "label": "비상대책위원회 연서명 안내",
+     "url": "https://www.instagram.com/p/DhZVokllsZ6/",
+     "type": "instagram"
+    },
+    {
+     "label": "2차 총회 소집 연서명 · 구글 로그인",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSdqWy_thpDHvatYyE2NHfRa48f4rccf8IwL2Pz_2JoKITFyuQ/viewform?usp=header",
+     "type": "survey"
+    },
+    {
+     "label": "1차 총회 공고",
+     "url": "https://www.instagram.com/p/DhZVkRjloVV/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "yeungjin",
+   "name": "영진전문대학교",
+   "campus": null,
+   "region": "대구",
+   "stage": "의견취합",
+   "stance_label": "재학생 의견 수렴 마감",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "총학생회 운영위원회가 대법원장 탄핵소추와 시국선언에 관한 건의 및 공론화 방안을 접수했습니다. 수렴한 의견을 토대로 대응 방안을 심의하겠다고 밝혔습니다. 학생총회 소집 연서명과는 별개입니다.",
+   "status_source_label": "의견 수렴 마감",
+   "sources": [
+    {
+     "label": "총학생회 공지 재게시",
+     "url": "https://www.fmkorea.com/10683907557",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "mmu",
+   "name": "국립목포해양대학교",
+   "campus": null,
+   "region": "전남",
+   "stage": "의견취합",
+   "stance_label": "사전 조사 결과·후속 의견 조사",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "사전 조사 응답 263명 중 참석 의향은 137명, 불참 21명, 미정 105명이었습니다. 개회 정족수는 497명입니다. 총학생회는 온·오프라인 참석 가능 인원을 다시 확인할지, 희망자가 연명한 성명문을 전달할지 의견을 받았습니다.",
+   "status_source_label": "의견 수렴 마감",
+   "sources": [
+    {
+     "label": "총학생회 조사 결과·후속 안내",
+     "url": "https://www.instagram.com/p/DhZ-Q4cEuGg/",
+     "type": "instagram"
+    },
+    {
+     "label": "후속 의견 조사 · 네이버 로그인",
+     "url": "https://naver.me/G7NpQfPX",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "dymc",
+   "name": "동양미래대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "의견취합",
+   "stance_label": "학생총회 개최 의견 조사(12/28 20시까지)",
+   "date": "2026-12-28",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "총학생회가 학생총회 개최에 대한 의견과 방학 중 현장 참석 의향을 묻습니다. 규탄 결의안과 후속 대응 위임은 검토 중인 안건입니다. 총회 개최 여부와 안건은 현 총학생회와 차기 총학생회가 논의합니다.",
+   "status_source_label": "개최 의견 조사",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhVP3swmEsc/",
+     "type": "instagram"
+    },
+    {
+     "label": "사전 의견 조사",
+     "url": "https://forms.gle/dQP223a5QvXcitCM8",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "dhc",
+   "name": "대구보건대학교",
+   "campus": null,
+   "region": "대구",
+   "stage": "의견취합",
+   "stance_label": "참석 수요 조사",
+   "date": "2026-12-25",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "학급별 단체 대화방을 통해 참석 의사를 조사합니다. 500명 이상이 참석 의사를 밝히면 소집을 추진합니다. 정식 소집 요구에는 회원 500명 이상의 연서가, 개회에는 재적 회원 절반 이상의 출석이 필요합니다.",
+   "status_source_label": "참석 수요 조사",
+   "sources": [
+    {
+     "label": "총학생회 수요 조사 안내",
+     "url": "https://www.instagram.com/p/DhXgXJKKhOa/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집·개회 요건",
+     "url": "https://www.instagram.com/p/DhXeMWSKitf/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "karts",
+   "name": "한국예술종합학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 230명(목표 506명, 1/3 마감)",
+   "date": "2026-12-28",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "예술사과정 재학생을 대상으로 규탄 결의안을 논의할 학생총회 소집을 요구하고 있습니다. 12월 28일 5시 41분 기준 소집 목표 506명까지 276명이 남았습니다. 중복과 서명 자격을 확인하기 전 집계입니다.",
+   "status_source_label": "연서명 230명",
+   "sources": [
+    {
+     "label": "추진단 마감일 공지",
+     "url": "https://www.instagram.com/p/DhcPmKvE2MR/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 실시간 집계",
+     "url": "https://karts-petition.netlify.app/",
+     "type": "aggregator"
+    },
+    {
+     "label": "집계 안내",
+     "url": "https://www.instagram.com/p/DhaPZQSoggy/",
+     "type": "instagram"
+    },
+    {
+     "label": "26일 참여 현황",
+     "url": "https://www.instagram.com/p/DhaM9EyIVNR/",
+     "type": "instagram"
+    },
+    {
+     "label": "25일 참여 현황",
+     "url": "https://www.instagram.com/p/DhXykaDIMSj/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 요구 안내",
+     "url": "https://www.instagram.com/p/DhXZJqYGFTs/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 연서명",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSeiI9HxsmAfxbZsH-v6SQ75vgJQqa1W84SUXfZagenQwTOCdg/viewform",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "hanseo",
+   "name": "한서대학교",
+   "campus": null,
+   "region": "충남",
+   "stage": "의견취합",
+   "stance_label": "재학생 의견 수렴 마감",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "총학생회가 대법원장 탄핵소추안 가결에 대한 학생 의견을 모았습니다. 후속 공지는 확인 중입니다.",
+   "status_source_label": "의견 수렴 마감",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhR36QOGHaK/",
+     "type": "instagram"
+    },
+    {
+     "label": "의견 조사",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSc9XYyI8N0ajlEbb8Qt264AHzQWz-eGfPZOX6qG1f8N0YPC-A/viewform?usp=dialog",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "semyung",
+   "name": "세명대학교",
+   "campus": null,
+   "region": "충북",
+   "stage": "의견취합",
+   "stance_label": "찬반 의견 수렴(12/30 결과 공개 예정)",
+   "date": "2026-12-26",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "총학생회가 재학생에게 대법원장 탄핵소추안 가결에 대한 찬반과 의견을 묻습니다. 응답은 학생사회 의견서 작성에 활용됩니다.",
+   "status_source_label": "의견 수렴",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhUfuXej8Gy/",
+     "type": "instagram"
+    },
+    {
+     "label": "의견 조사 · 구글 로그인",
+     "url": "https://forms.gle/2eUPJkAX2RPPVd3c8",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "honam",
+   "name": "호남대학교",
+   "campus": null,
+   "region": "광주",
+   "stage": "미진행",
+   "stance_label": "대표자회의 소집 예정(회칙 개정, 총회 일정 미정)",
+   "date": "2026-12-31",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "회칙 개정안 공고 기간을 지키기 위해 회의 날짜를 28일에서 31일로 변경했습니다. 학생총회 개최에 앞서 긴급 전체학생대표자회의에서 총학생회 회칙 개정안을 심의합니다. 학생총회 일정은 아직 정해지지 않았습니다.",
+   "status_source_label": "대표자회의 소집",
+   "sources": [
+    {
+     "label": "대표자회의 일정 변경",
+     "url": "https://www.instagram.com/p/DhapSxuS1ze/",
+     "type": "instagram"
+    },
+    {
+     "label": "기존 소집 공고",
+     "url": "https://www.instagram.com/p/DhUAcHiy9EB/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "kyungwoon",
+   "name": "경운대학교",
+   "campus": null,
+   "region": "경북",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 418명(총학생회 집계)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "총학생회는 연서명 418명을 바탕으로 학교 인재개발처에 개최를 건의할 예정입니다. 일시와 장소는 학교와 협의한 뒤 공지합니다.",
+   "status_source_label": "연서명 418명",
+   "sources": [
+    {
+     "label": "총학생회 집계와 추진 절차",
+     "url": "https://www.instagram.com/p/DhddcTtEizD/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 연서명 공지",
+     "url": "https://www.instagram.com/p/DhXptR2El6_/",
+     "type": "instagram"
+    },
+    {
+     "label": "개최 검토 경과",
+     "url": "https://www.instagram.com/p/DhWP61CSvyh/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "jnu-yeosu",
+   "name": "전남대학교",
+   "campus": "여수캠퍼스",
+   "region": "전남",
+   "stage": "미진행",
+   "stance_label": "총회 개회 무산(정족수 미달, 표결 없이 해산)",
+   "date": "2026-12-25",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "23일 13시에 소집했습니다. 비공식 현황표에 따르면 25일 0시 41분 총학생회장이 보고한 출석 인원은 105명입니다. 개회 정족수 250명에 미달해 표결 없이 해산했습니다. 광주캠퍼스 표결과는 별도입니다.",
+   "status_source_label": "개회 무산",
+   "sources": [
+    {
+     "label": "KBC 광주방송 보도",
+     "url": "https://news.ikbc.co.kr/article/view/kbc202612240045",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhPsSWfGi_T/",
+     "type": "instagram"
+    },
+    {
+     "label": "여수MBC 연장 보도",
+     "url": "https://ysmbc.co.kr/NewsArticle/1551726",
+     "type": "news"
+    },
+    {
+     "label": "여수 총학생회 성원 보고",
+     "url": "https://www.youtube.com/watch?v=3JYATzTYMJo&t=26376s",
+     "type": "news"
+    },
+    {
+     "label": "인원 집계",
+     "url": "https://krassemble.org/jnu-yeosu",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "kangnam",
+   "name": "강남대학교",
+   "campus": null,
+   "region": "경기",
+   "stage": "연서명",
+   "stance_label": "소집 연서명(12/26 23:59 마감)",
+   "date": "2026-12-26",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "비공식 현황표에 따르면 25일 9시 기준 소집 요건 952명 중 323명이 서명했습니다. 총학생회와 동아리연합회가 2학기 재학생을 대상으로 긴급 학생총회 소집 동의를 받았습니다. 탄핵소추 규탄에 대한 찬반을 묻는 절차와 구분됩니다.",
+   "status_source_label": "소집 연서명",
+   "sources": [
+    {
+     "label": "공동 공지",
+     "url": "https://www.instagram.com/p/DhVbaqWmeQd/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 · 네이버 로그인",
+     "url": "https://naver.me/xoGsZb9I",
+     "type": "aggregator"
+    },
+    {
+     "label": "학생총회 현황표",
+     "url": "https://krassemble.org/kangnam",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "gangseo",
+   "name": "강서대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "의견취합",
+   "stance_label": "참석 신청 98명(개최 1/4 14시로 연기)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "25일 중앙운영위원회 발표에서 98명이 참석, 29명이 불참으로 답했습니다. 개최 예정일을 12월 29일에서 2027년 1월 4일 14시로 변경했습니다. 참석 신청이 350명에 미달하면 열리지 않습니다. 최종 집계는 확인 중입니다.",
+   "status_source_label": "참석 신청 98명",
+   "sources": [
+    {
+     "label": "중앙운영위원회 일정 변경",
+     "url": "https://www.instagram.com/p/DhXqxR6kVU7/",
+     "type": "instagram"
+    },
+    {
+     "label": "중간 집계",
+     "url": "https://www.instagram.com/p/DhUX4e3kVN7/",
+     "type": "instagram"
+    },
+    {
+     "label": "중앙운영위원회 안내",
+     "url": "https://www.instagram.com/p/DhS5r28kQCR/",
+     "type": "instagram"
+    },
+    {
+     "label": "사전 신청 · 학교 계정",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSetMASSAZ5e9YubiM6i-PIH90CYItn_xWJC8uJdjUwlYdoabg/viewform?usp=dialog",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "daelim",
+   "name": "대림대학교",
+   "campus": null,
+   "region": "경기",
+   "stage": "연서명",
+   "stance_label": "학생 연대서명 93명(목표 372명)",
+   "date": "2026-12-24",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "학생 개인이 총회 개최를 요청하며 진행한 서명에 목표 372명 중 93명이 참여했습니다. 타 대학 학생도 포함돼 재학생 유효 서명 수는 확인되지 않았습니다.",
+   "status_source_label": "학생 연대서명",
+   "sources": [
+    {
+     "label": "서명 현황",
+     "url": "https://www.instagram.com/p/DhVIOvKzBqq/",
+     "type": "instagram"
+    },
+    {
+     "label": "참여 범위",
+     "url": "https://www.instagram.com/p/DhUtF03zKFs/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진 경위",
+     "url": "https://www.instagram.com/p/DhUVEMnusUj/",
+     "type": "instagram"
+    },
+    {
+     "label": "서명 안내",
+     "url": "https://www.instagram.com/p/DhUUGvJT940/",
+     "type": "instagram"
+    },
+    {
+     "label": "연대서명 · 구글 로그인",
+     "url": "https://forms.gle/P9fKDw2FErjzPW7bA",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "knsu",
+   "name": "한국체육대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "의견취합",
+   "stance_label": "의견 수렴 투표 미개표 종료(647명 참여)",
+   "date": "2026-12-24",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "투표권자 2,335명 중 647명(27.71%)이 참여했습니다. 최소 개표 기준 779명에 미달해 선택지별 결과는 공개되지 않았습니다. 학생총회 의결과 별개인 비구속적 의견 조사입니다.",
+   "status_source_label": "미개표 종료",
+   "sources": [
+    {
+     "label": "총학생회장 당선인 공고",
+     "url": "https://www.instagram.com/p/DhU1yY3Sb7S/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "chungwoon-incheon",
+   "name": "청운대학교",
+   "campus": "인천캠퍼스",
+   "region": "인천",
+   "stage": "의견취합",
+   "stance_label": "설문 157명(후속 논의 방식 조사)",
+   "date": "2026-12-24",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "전체 157명 중 후속 의견 수렴 방식에 답한 122명의 67.2%가 임시총회 논의를 선택했습니다. 대의원(과대표)의 참석 의사를 확인 중이며, 전체 학생이 참여하는 학생총회를 위해 회칙 개정을 요구할 예정입니다.",
+   "status_source_label": "설문 157명",
+   "sources": [
+    {
+     "label": "자치기구 설문 결과",
+     "url": "https://www.instagram.com/p/DhVsvghmVKw/",
+     "type": "instagram"
+    },
+    {
+     "label": "조사 공지",
+     "url": "https://www.instagram.com/p/DhPufslGXBw/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "hanshin",
+   "name": "한신대학교",
+   "campus": null,
+   "region": "경기",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 454명(목표 500명)",
+   "date": "2026-12-28",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "개인정보 제공에 동의한 응답자 기준으로 소집 목표 500명의 90.8%입니다.",
+   "status_source_label": "연서명 454명",
+   "sources": [
+    {
+     "label": "학생 추진단 안내",
+     "url": "https://www.instagram.com/p/DhUqsspBT3h/",
+     "type": "instagram"
+    },
+    {
+     "label": "실시간 집계",
+     "url": "https://script.google.com/macros/s/AKfycbxT7-8cM3vJngINv_l9Vin0AhzmV1Qtc-v0xsf6gR0TNnDQ6meYqs3zeGqWWv3_dGOo/exec",
+     "type": "news"
+    },
+    {
+     "label": "연서명 · 구글 로그인",
+     "url": "https://forms.gle/Vi4e8UCQLLMaLtD98",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "seowon",
+   "name": "서원대학교",
+   "campus": null,
+   "region": "충북",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 1차 마감(중간 545명·목표 753명)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "추진단이 27일 0시에 공개한 중간 집계는 545명입니다. 소집을 요구하려면 753명 이상이 필요합니다. 1차 마감 결과와 소집 여부는 아직 확인되지 않았습니다.",
+   "status_source_label": "1차 마감",
+   "sources": [
+    {
+     "label": "27일 0시 집계",
+     "url": "https://www.instagram.com/p/DhauA3XhX3R/",
+     "type": "instagram"
+    },
+    {
+     "label": "참여·철회 안내",
+     "url": "https://www.instagram.com/p/DhatEv6GEy_/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 27일 0시 집계",
+     "url": "https://www.instagram.com/p/DhZtg9gMmLY/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 26일 3시 집계",
+     "url": "https://www.instagram.com/p/DhYbKXjhYDE/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생 추진단 요구서",
+     "url": "https://www.instagram.com/p/DhVBYy6nTUk/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 목표",
+     "url": "https://www.instagram.com/p/DhVButJxwC6/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 · 네이버 로그인",
+     "url": "https://naver.me/IDkLP1A6",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "seoil",
+   "name": "서일대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 463명(기준 1,398명, 12/29 18시 마감)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "27일 정오 총학생회 집계로 소집 기준 1,398명의 33.1%가 서명했습니다. 재학 여부와 개인정보 동의를 확인하기 전 수치입니다. 개회 정족수는 1,864명입니다. 전공심화과정을 포함한 재학생은 총학생회 프로필의 네이버폼에서 소집을 요구하거나 의견을 남길 수 있습니다. 규탄 결의안 표결은 별도입니다.",
+   "status_source_label": "연서명 463명",
+   "sources": [
+    {
+     "label": "총학생회 정오 집계",
+     "url": "https://www.instagram.com/p/Dhb6_bYSKj-/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 요건·참여 안내",
+     "url": "https://www.instagram.com/p/DhXuullGREX/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 프로필",
+     "url": "https://www.instagram.com/seoil_42/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "sungshin",
+   "name": "성신여자대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 924명(12/27 마감, 최종 확인 중)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "추진단은 27일 17시 2분에 서명 924명으로 중간 집계를 발표했습니다. 최종 인원과 소집 요건 충족 여부는 확인 중입니다.",
+   "status_source_label": "마감 시각 경과",
+   "sources": [
+    {
+     "label": "추진단 17시 02분 집계",
+     "url": "https://www.instagram.com/p/DhcdNKKCkma/",
+     "type": "instagram"
+    },
+    {
+     "label": "27일 0시 추진단 집계",
+     "url": "https://www.instagram.com/p/Dhao47oCu7D/",
+     "type": "instagram"
+    },
+    {
+     "label": "25일 추진단 집계",
+     "url": "https://www.instagram.com/p/DhWl3NACgZF/",
+     "type": "instagram"
+    },
+    {
+     "label": "24일 집계",
+     "url": "https://www.instagram.com/p/DhUwKLWCciR/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 · 구글 로그인",
+     "url": "https://forms.gle/6qzN3hXGF7g7q6Cx6",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "dongduk",
+   "name": "동덕여자대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "미진행",
+   "stance_label": "소집 기준 미달(214명·기준 652명)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "추진단이 발표한 최종 참여 인원은 214명입니다. 학생총회 소집에 필요한 재학생 10분의 1인 652명에 미치지 못했습니다.",
+   "status_source_label": "소집 기준 미달",
+   "sources": [
+    {
+     "label": "추진단 최종 결과",
+     "url": "https://www.instagram.com/p/DhdVFcUCgmQ/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 추가 동의 안내",
+     "url": "https://www.instagram.com/p/DhaDFwCC-hH/",
+     "type": "instagram"
+    },
+    {
+     "label": "기존 서명자 추가 동의",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhM7Q3PVtjbCfTWAdQv7X_GDy7ztKsZYrLbNd5ze52f9Sotg/viewform?usp=header",
+     "type": "survey"
+    },
+    {
+     "label": "추진단 집계와 목표 변경",
+     "url": "https://www.instagram.com/p/DhX8loGH8sk/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 공지",
+     "url": "https://www.instagram.com/p/DhUwzQ5Cz1u/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 · 구글 로그인",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSegzE1gCCMECK1WNc4JLXEd_ZvVHydNq-B9rxUfPxlBNvzkcg/viewform?usp=dialog",
+     "type": "survey"
+    },
+    {
+     "label": "학생총회 현황표",
+     "url": "https://krassemble.org/",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "kunsan",
+   "name": "국립군산대학교",
+   "campus": null,
+   "region": "전북",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 진행(목표 600명)",
+   "date": "2026-12-28",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "총학생회가 소집을 위한 연서명을 받고 있습니다. 총회 개회에는 재적회원 8분의 1 이상이 참석해야 합니다.",
+   "status_source_label": "소집 연서명",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhUIBJXx0FN/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 · 구글 로그인",
+     "url": "https://forms.gle/RzGDYiY49G87MiXe6",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "swu",
+   "name": "서울여자대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "연서명",
+   "stance_label": "재서명 204명(12/30 23:59까지 연장)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "12월 27일 23시 30분 기준 재서명에 204명이 참여했습니다. 이전 집계 510명은 합산하지 않았습니다. 새 연서명 양식은 서울여대 에브리타임에서 안내합니다.",
+   "status_source_label": "연서명 204명",
+   "sources": [
+    {
+     "label": "추진단 마감 연장 안내",
+     "url": "https://www.instagram.com/p/DhdlpdIB3WG/",
+     "type": "instagram"
+    },
+    {
+     "label": "27일 23시 30분 집계",
+     "url": "https://www.instagram.com/p/DhdJYknNmE6/",
+     "type": "instagram"
+    },
+    {
+     "label": "27일 18시 30분 집계",
+     "url": "https://www.instagram.com/p/Dhcn0RJhHmq/",
+     "type": "instagram"
+    },
+    {
+     "label": "27일 12시 30분 집계",
+     "url": "https://www.instagram.com/p/Dhb9_TIPGht/",
+     "type": "instagram"
+    },
+    {
+     "label": "27일 0시 30분 집계",
+     "url": "https://www.instagram.com/p/Dhar0qIt3DD/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 19시 집계",
+     "url": "https://www.instagram.com/p/DhaGMith30m/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 재모집 집계",
+     "url": "https://www.instagram.com/p/DhZShwPpvik/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 재모집 공지",
+     "url": "https://www.instagram.com/p/DhXTzZiONUA/",
+     "type": "instagram"
+    },
+    {
+     "label": "진행 안내",
+     "url": "https://www.instagram.com/swu_yonseo/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "pcu",
+   "name": "배재대학교",
+   "campus": null,
+   "region": "대전",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 305명(기준 2,555명)",
+   "date": "2026-12-28",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "학부 재학생의 3분의 1인 2,555명이 서명하면 총학생회에 소집을 요구할 수 있습니다.",
+   "status_source_label": "연서명 305명",
+   "sources": [
+    {
+     "label": "소집 연서명 · 학교 계정",
+     "url": "https://pcu-action.pcuaction.workers.dev/",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "sunmoon",
+   "name": "선문대학교",
+   "campus": null,
+   "region": "충남",
+   "stage": "의견취합",
+   "stance_label": "참여 의사 조사(12/30 17시 개최 검토)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "재학생의 임시 학생총회 참여 의사와 의견을 묻습니다. 30일 17시 개최를 검토하고 있습니다.",
+   "status_source_label": "참여 의사 조사",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhUtkeikwvi/",
+     "type": "instagram"
+    },
+    {
+     "label": "총의 조사 · 네이버 로그인",
+     "url": "https://naver.me/GVVFFcn4",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "hoseo",
+   "name": "호서대학교",
+   "campus": null,
+   "region": "충남",
+   "stage": "미진행",
+   "stance_label": "총회 개최 무산(수요조사 951명 참석 의사·정족수 미달)",
+   "date": "2026-12-26",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "응답자 1,062명 중 1,041명이 총회 개최가 필요하다고 답했고 951명이 참석 의사를 밝혔습니다. 재학 여부와 중복 응답을 검증하기 전 수치입니다. 중앙운영위원회는 참석 의사를 밝힌 인원이 개의 정족수 5,784명에 미치지 못해 총회를 열지 못한다고 밝혔습니다. 공동 서명은 별도로 받을 예정입니다.",
+   "status_source_label": "개최 무산",
+   "sources": [
+    {
+     "label": "중앙운영위원회 조사 결과",
+     "url": "https://www.instagram.com/p/DhaVpSbn-HS/",
+     "type": "instagram"
+    },
+    {
+     "label": "중앙운영위원회 안내",
+     "url": "https://www.instagram.com/p/DhUbkOxH21l/",
+     "type": "instagram"
+    },
+    {
+     "label": "종료된 조사 · 네이버 로그인",
+     "url": "https://naver.me/xfbqpWlT",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "jj",
+   "name": "전주대학교",
+   "campus": null,
+   "region": "전북",
+   "stage": "의견취합",
+   "stance_label": "개최 의견 조사(12/26 마감)",
+   "date": "2026-12-26",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "총학생회가 학생총회 개최 여부를 결정하기 위해 재학생 의견을 조사합니다.",
+   "status_source_label": "개최 의견 조사",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhVELDhS6fr/",
+     "type": "instagram"
+    },
+    {
+     "label": "설문 · 네이버 로그인",
+     "url": "https://form.naver.com/response/DAbWebEh91n",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "woosong",
+   "name": "우송대학교",
+   "campus": null,
+   "region": "대전",
+   "stage": "의견취합",
+   "stance_label": "긴급 임시대의원회(12/28 15시)·총의조사(정오까지)",
+   "date": "2026-12-28",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "W10 사회복지융합관 1층 시청각실에서 비상 학생총회 개최 여부를 논의합니다. 학생총회 일정은 미정입니다. 총학생회는 28일 정오까지 재학생 총의조사를 진행합니다. 휴학생·졸업생·제적생은 대상에서 제외됩니다. 이 조사는 향후 논의를 위한 의견 수렴입니다.",
+   "status_source_label": "대의원회 소집",
+   "sources": [
+    {
+     "label": "총학생회 총의조사 안내",
+     "url": "https://www.instagram.com/p/DhZZSrDDxYS/",
+     "type": "instagram"
+    },
+    {
+     "label": "재학생 총의조사 · MS 로그인",
+     "url": "https://forms.cloud.microsoft/r/EQp9K2mpBE?origin=QRCode",
+     "type": "survey"
+    },
+    {
+     "label": "대의원회 소집 공고",
+     "url": "https://www.instagram.com/p/DhVA554PRsi/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "gwangju-univ",
+   "name": "광주대학교",
+   "campus": null,
+   "region": "광주",
+   "stage": "의견취합",
+   "stance_label": "소집 요구·참여 의사 조사 예고",
+   "date": "2026-12-23",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "총학생회가 학생총회 개최 요구와 참석 의사를 조사하겠다고 밝혔습니다. 개회에는 재적 회원 3분의 1 이상, 의결에는 출석 회원 3분의 2 이상이 필요합니다.",
+   "status_source_label": "참여 조사 예고",
+   "sources": [
+    {
+     "label": "KBC 광주방송 보도",
+     "url": "https://news.ikbc.co.kr/article/view/kbc202612240045",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "mjc",
+   "name": "명지전문대학",
+   "campus": null,
+   "region": "서울",
+   "stage": "미진행",
+   "stance_label": "소집 기준 미달(845명·기준 1,149명)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "845명이 서명해 소집 기준 1,149명에 304명이 부족했습니다. 총학생회는 내부 논의를 거쳐 후속 대응 방향을 공지하겠다고 밝혔습니다.",
+   "status_source_label": "소집 기준 미달",
+   "sources": [
+    {
+     "label": "총학생회 최종 집계",
+     "url": "https://www.instagram.com/p/Dhb-g73ztqu/",
+     "type": "instagram"
+    },
+    {
+     "label": "27일 0시 중간 집계",
+     "url": "https://www.instagram.com/p/DhaoYTXTmDE/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 안내",
+     "url": "https://www.instagram.com/p/DhTN6WDE2Wb/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "sungkyul",
+   "name": "성결대학교",
+   "campus": null,
+   "region": "경기",
+   "stage": "연서명",
+   "stance_label": "유효 500명 소집 요구서 제출(기준 448명)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "추진단은 접수 508건에서 무효 8건을 뺀 500명의 명단과 소집 요구서를 비상대책위원회에 제출했습니다. 소집 요구 기준 448명을 넘겼으며, 개최 여부와 일정은 비상대책위원회의 답변을 기다리고 있습니다.",
+   "status_source_label": "유효 500명 제출",
+   "sources": [
+    {
+     "label": "추진단 제출 안내",
+     "url": "https://www.instagram.com/p/DhdAUfCI5WC/",
+     "type": "instagram"
+    },
+    {
+     "label": "23시 30분 집계",
+     "url": "https://www.instagram.com/p/DhalwL3I9WE/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 21시 집계",
+     "url": "https://www.instagram.com/p/DhaUKWooxMu/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 17시 집계",
+     "url": "https://www.instagram.com/p/DhZ4d1dEQly/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 1차 확인 결과",
+     "url": "https://www.instagram.com/p/DhZNb1eowWx/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 요건과 절차",
+     "url": "https://www.instagram.com/p/DhTatbPow6u/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 연서명",
+     "url": "https://forms.gle/nnJj8HeBrrSMAeNX8",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "inhatec",
+   "name": "인하공업전문대학",
+   "campus": null,
+   "region": "인천",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 241건(12/27 23:59까지)",
+   "date": "2026-12-24",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "중복과 자격을 확인하기 전 접수 건수입니다. 재학생 10분의 1 이상의 요구가 필요하며 27일 23시 59분까지 받습니다.",
+   "status_source_label": "연서명 241건",
+   "sources": [
+    {
+     "label": "전국 학생총회 현황표",
+     "url": "https://krassemble.org/",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "anyang",
+   "name": "안양대학교",
+   "campus": null,
+   "region": "경기",
+   "stage": "연서명",
+   "stance_label": "연서명 739명 제출(총학생회 명부 대조 중)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "대표 연서인이 총학생회에 739명의 명단과 연서문을 제출했습니다. 총학생회는 재학생 명부와 대조해 500명 이상의 재학 사실이 확인되면 소집을 공고할 예정입니다.",
+   "status_source_label": "연서명 739명 제출",
+   "sources": [
+    {
+     "label": "총학생회 접수·검증 안내",
+     "url": "https://www.instagram.com/p/DhcGuZxmRZ3/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 안내",
+     "url": "https://www.instagram.com/p/DhU32OxBkPT/",
+     "type": "instagram"
+    },
+    {
+     "label": "전국 학생총회 현황표",
+     "url": "https://krassemble.org/",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "duksung",
+   "name": "덕성여자대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 355명(목표 545명)",
+   "date": "2026-12-26",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "재학 여부를 확인하기 전 집계로 잠정 목표 545명의 약 65%입니다. 추진 학생들은 대학알리미 공시를 토대로 목표를 다시 계산했으며 28일 이후 학교 답변에 따라 달라질 수 있다고 밝혔습니다.",
+   "status_source_label": "연서명 355명",
+   "sources": [
+    {
+     "label": "추진 학생 26일 집계",
+     "url": "https://www.instagram.com/p/DhaLEp6xVft/",
+     "type": "instagram"
+    },
+    {
+     "label": "참여 인원과 잠정 목표",
+     "url": "https://www.instagram.com/p/DhVE3sCRUhB/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 연서명 · 구글 로그인",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSexyFWM_SmZly8A-8PL2emo9USBB_499np7tW5S9DxNE4qezw/viewform?usp=header",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "scnu",
+   "name": "국립순천대학교",
+   "campus": null,
+   "region": "전남",
+   "stage": "미진행",
+   "stance_label": "소집 기준 미달(325명·기준 795명), 12/28 대표자회의",
+   "date": "2026-12-28",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "연서명은 325명으로 소집 기준 795명에 미달했습니다. 학생회관 2층 문화강당과 구글 미트에서 학생총회 개최 여부와 규정 개정을 논의합니다. 학생총회 일정은 미정입니다.",
+   "status_source_label": "소집 기준 미달",
+   "sources": [
+    {
+     "label": "긴급 회의 공고",
+     "url": "https://www.instagram.com/p/DhU3g8Guczo/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황표",
+     "url": "https://krassemble.org/sunchon",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "iccu",
+   "name": "인천가톨릭대학교",
+   "campus": null,
+   "region": "인천",
+   "stage": "연서명",
+   "stance_label": "소집 연서명(12/28 23:59까지, 기준 416명)",
+   "date": "2026-12-28",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "학생들이 28일 23시 59분까지 서명을 받습니다. 제시된 소집 요구 기준은 재학생 624명 중 416명입니다.",
+   "status_source_label": "소집 연서명",
+   "sources": [
+    {
+     "label": "전국 학생총회 현황표",
+     "url": "https://krassemble.org/",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "ptu",
+   "name": "평택대학교",
+   "campus": null,
+   "region": "경기",
+   "stage": "연서명",
+   "stance_label": "학생 발의 소집 연서",
+   "date": "2026-12-28",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "재학생이 학생총회 소집을 요청하는 연서입니다. 소집 요건은 정회원 10분의 1 이상입니다.",
+   "status_source_label": "학생 발의 연서",
+   "sources": [
+    {
+     "label": "경영학과 안내",
+     "url": "https://www.instagram.com/p/DhQ_5CjhGp6/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 소집 연서",
+     "url": "https://forms.gle/BJ6jv4MxMM7iGFwb8",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "sookmyung",
+   "name": "숙명여자대학교",
+   "campus": null,
+   "region": "서울",
+   "stage": "연서명",
+   "stance_label": "소집 연서명 319명(목표 874명)",
+   "date": "2026-12-27",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "추진단 집계로 현장 138명과 온라인 181명, 총 319명이 서명했습니다. 목표까지 555명이 남았습니다. 27일까지 프라임관 지하 1층 로비에서 10~22시에 현장 서명을 받았습니다. 학부 재학생은 학교 구글 계정으로도 서명할 수 있습니다. 26일 졸업생 319명이 총회 개최와 자유로운 토론을 지지하는 글을 발표했습니다. 이 인원은 학생총회 소집 연서명에 포함되지 않습니다.",
+   "status_source_label": "연서명 319명",
+   "sources": [
+    {
+     "label": "추진단 17시 56분 집계",
+     "url": "https://www.instagram.com/p/DhcmpB2H3fo/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 16시 39분 집계표",
+     "url": "https://www.instagram.com/p/DhcfZuRn-A7/",
+     "type": "instagram"
+    },
+    {
+     "label": "27일 추진단 집계",
+     "url": "https://www.instagram.com/p/DhcIN4SI8li/",
+     "type": "instagram"
+    },
+    {
+     "label": "26일 마감 집계",
+     "url": "https://www.instagram.com/p/DhauEJfnweW/",
+     "type": "instagram"
+    },
+    {
+     "label": "졸업생 319명 지지문",
+     "url": "https://www.instagram.com/p/Dhafq49H3xQ/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 16시 집계",
+     "url": "https://www.instagram.com/p/DhZ75jLH6WM/",
+     "type": "instagram"
+    },
+    {
+     "label": "시간 연장·온라인 참여 안내",
+     "url": "https://www.instagram.com/p/DhZwC8qn6Cg/",
+     "type": "instagram"
+    },
+    {
+     "label": "온라인 연서명 · 학교 계정",
+     "url": "https://script.google.com/a/macros/sookmyung.ac.kr/s/AKfycbxKHrfp7Hpm0rL4OfIS6gg95j5DRio9UVLBOJvHVy3yyoGEo6oSLyw2Nxt3PfFVPAk0eA/exec",
+     "type": "news"
+    },
+    {
+     "label": "추진단 공지",
+     "url": "https://www.instagram.com/sookmyung_womens_874/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "cju",
+   "name": "청주대학교",
+   "campus": null,
+   "region": "충북",
+   "stage": "시국선언",
+   "stance_label": "시국선언 연서명 1,782명(총회 소집 요구와 별도)",
+   "date": "2026-12-24",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": false,
+   "counter_note": null,
+   "notes": "총학생회가 22~23일 받은 1,907건에서 미동의·중복·학번 오류 등 125건을 제외해 1,782명으로 확정했습니다. 시국선언에 동의한 인원으로 학생총회 소집 요구와는 별도입니다.",
+   "status_source_label": "선언 서명 1,782명",
+   "sources": [
+    {
+     "label": "총학생회 최종 집계",
+     "url": "https://www.instagram.com/p/DhT5cHIkjtn/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 안내",
+     "url": "https://www.instagram.com/p/DhPe0s-EfUy/",
+     "type": "instagram"
+    },
+    {
+     "label": "시국선언 원문",
+     "url": "https://www.instagram.com/p/DhPefxQEctO/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 추진 현황 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "기타·절차"
+  },
+  {
+   "id": "pnu-petition",
+   "name": "부산대학교",
+   "campus": null,
+   "region": "부산",
+   "stage": "시국선언",
+   "stance_label": "탄핵 찬성·파면 촉구 시국선언 및 연서명(재학생·동문·교수)",
+   "date": "2026-12-17",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": {
+    "participants": 120,
+    "summary": "연서명 시작 하루 만에 120여 명 참여 보도(채널PNU)",
+    "url": null
+   },
+   "has_counter_movement": true,
+   "counter_note": "같은 대학의 총회의결(비판·우려)과 별개로 탄핵 찬성·파면 촉구 움직임이 병존.",
+   "notes": "재학생·동문·교수 등이 탄핵 찬성·파면 촉구 시국선언을 발표하고 연서명을 진행. 총학생회 중앙운영위원회 성명이 학생 전체 의견을 대표하지 못한다고 지적.",
+   "sources": [
+    {
+     "label": "뉴저널리스트투데이 (2026-12-21)",
+     "url": "https://newjournalist.today/detail.php?number=5724",
+     "type": "news"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "찬성·촉구"
+  },
+  {
+   "id": "jnu-declaration",
+   "name": "전남대학교",
+   "campus": "광주캠퍼스",
+   "region": "광주",
+   "stage": "시국선언",
+   "stance_label": "탄핵 찬성·파면 촉구 시국선언(재학생·교수·직원·동문 100여 명 연명)",
+   "date": "2026-12-16",
+   "order_rank": null,
+   "votes": null,
+   "attendance": null,
+   "sub_motions": [],
+   "survey": null,
+   "has_counter_movement": true,
+   "counter_note": "같은 대학의 총회의결(비판·우려)과 별개로 탄핵 찬성·파면 촉구 움직임이 병존.",
+   "notes": "총학생회장도 중앙운영위원회의 규탄 입장과 달리 개인 명의로 탄핵소추 지지 입장을 밝힘.",
+   "sources": [
+    {
+     "label": "뉴저널리스트투데이 (2026-12-21)",
+     "url": "https://newjournalist.today/detail.php?number=5724",
+     "type": "news"
+    }
+   ],
+   "last_checked": "2026-12-28",
+   "side": "찬성·촉구"
+  }
+ ],
+ "scheduled_assemblies": [
+  {
+   "id": "sch-01",
+   "name": "한국외국어대학교",
+   "campus": "글로벌캠퍼스",
+   "region": "경기",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 13:00",
+   "time": "13:00",
+   "iso_datetime": "2026-12-28T13:00:00+09:00",
+   "schedule_label": "12월 28일(월) 오후 1시 학생총회",
+   "summary": "백년관 컨퍼런스홀에서 총의조사 결과를 보고하고 탄핵소추 규탄 결의와 후속 대응의 중앙운영위원회 위임을 논의합니다. 22일 확대운영위원회에서 소집 요구안이 찬성 45표로 통과됐습니다.",
+   "sources": [
+    {
+     "label": "소집 공고 캡처",
+     "url": "https://www.fmkorea.com/10681774343",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-02",
+   "name": "세종대학교",
+   "campus": null,
+   "region": "서울",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 13:00",
+   "time": "13:00",
+   "iso_datetime": "2026-12-28T13:00:00+09:00",
+   "schedule_label": "12월 28일(월) 오후 1시 학생총회",
+   "summary": "교내 운동장에서 열립니다. 11시부터 대기할 수 있고 12시부터 입장합니다. 2학기 학부 재학생 1,000명 이상이 참석하면 개회합니다. 탄핵소추 규탄 결의와 후속 행동의 중앙운영위원회 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "중앙운영위원회 입장 안내",
+     "url": "https://www.instagram.com/p/DhcNa_TEzyo/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 및 안건 공고",
+     "url": "https://www.instagram.com/sejong_student/p/DhP0uY8z-qP/",
+     "type": "instagram"
+    },
+    {
+     "label": "총회 안내",
+     "url": "https://www.instagram.com/sejong_student/p/DhQTg0pzcAN/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-03",
+   "name": "광주교육대학교",
+   "campus": null,
+   "region": "광주",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 13:00",
+   "time": "13:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 13시 · 임시 학생총회",
+   "summary": "풍향문화관 하정웅 아트홀에서 학부 재학생을 대상으로 엽니다. 줌(Zoom) 참여는 사전 신청자만 가능합니다. 탄핵소추안 가결 규탄 입장 표명과 후속 대응의 중앙운영위원회 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhaNlAUnccq/",
+     "type": "instagram"
+    },
+    {
+     "label": "안건 안내",
+     "url": "https://siguk-today.com/schools/gwangju-education/",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-04",
+   "name": "영남대학교",
+   "campus": null,
+   "region": "경북",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 13:00",
+   "time": "13:00",
+   "iso_datetime": "2026-12-28T13:00:00+09:00",
+   "schedule_label": "12월 28일(월) 오후 1시 학생총회",
+   "summary": "정문 운동장에서 대법원장 탄핵소추에 관한 학생들의 의견을 듣습니다. 22일 중앙운영위원회에서 학생총회 소집을 의결했습니다.",
+   "sources": [
+    {
+     "label": "뉴스1 일정 보도",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6395687",
+     "type": "news"
+    },
+    {
+     "label": "경향신문 보도",
+     "url": "https://www.khan.co.kr/article/202612221850001",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-05",
+   "name": "국립목포대학교",
+   "campus": null,
+   "region": "전남",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 13:00",
+   "time": "13:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 13:00 · 학생총회",
+   "summary": "70주년기념관 청강아카데미홀. 총학생회가 일시와 장소를 먼저 알렸고, 재적 인원 확인 후 정족수를 공고할 예정입니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhSiVvVNxXf/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/mokpo",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-06",
+   "name": "강원대학교",
+   "campus": "강릉캠퍼스",
+   "region": "강원",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 13:00",
+   "time": "13:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 13:00 · 학생총회",
+   "summary": "24일 소집 연서가 접수됐습니다. 강릉캠퍼스 체육관에서 열리며 개회 정족수는 477명입니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhUrqeChvh3/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-07",
+   "name": "명지대학교",
+   "campus": "자연캠퍼스",
+   "region": "경기",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 13:00",
+   "time": "13:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 13:00 · 학생총회",
+   "summary": "24일 18시 기준 961건 중 905건이 유효했고, 소집 동의와 참석 의사를 함께 밝힌 846명으로 소집 요건을 채웠습니다. 야외음악당에서 열 예정이며 실내로 변경될 수 있습니다.",
+   "sources": [
+    {
+     "label": "총학생회 요건 충족 안내",
+     "url": "https://www.instagram.com/p/DhU8GD6AaXY/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황표",
+     "url": "https://krassemble.org/mju-natural",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-08",
+   "name": "용인대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 13:00",
+   "time": "13:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 13:00 · 학생총회",
+   "summary": "무도대학 단호홀. 학생총회 임시 회칙에 따라 재적 인원 4,960명 중 496명 이상이 출석해야 개회합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhVczSzv6H-/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-09",
+   "name": "건국대학교",
+   "campus": "글로컬캠퍼스",
+   "region": "충북",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 14:00",
+   "time": "14:00",
+   "iso_datetime": "2026-12-28T14:00:00+09:00",
+   "schedule_label": "12월 28일(월) 오후 2시 학생총회",
+   "summary": "글로컬캠퍼스 노천극장에서 탄핵소추 규탄 결의와 후속 행동의 중앙운영위원회 위임을 논의합니다. 비상 학생총회는 정회원 10분의 1 이상이 출석해야 열리며, 출석 회원 과반수의 찬성으로 의결합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhPmO2QBrdK/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-10",
+   "name": "한림대학교",
+   "campus": null,
+   "region": "강원",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 14:00",
+   "time": "14:00",
+   "iso_datetime": "2026-12-28T14:00:00+09:00",
+   "schedule_label": "12월 28일(월) 오후 2시 학생총회",
+   "summary": "22일 중앙운영위원회가 소집 요구안을 의결했습니다. 대학본부 앞 잔디광장에서 탄핵소추 규탄 결의와 후속 대응을 논의합니다. 개회 정족수는 688명입니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/hallym40th_chanlan/p/DhQFrfbSqqm/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 보도",
+     "url": "https://www.yna.co.kr/view/AKR20261222091851062",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-11",
+   "name": "조선대학교",
+   "campus": null,
+   "region": "광주",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 15:00",
+   "time": "15:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 15:00 · 학생총회",
+   "summary": "교내 1·8극장. 탄핵소추 규탄 결의와 후속 조치의 중앙운영위원회 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "뉴스1 보도",
+     "url": "https://www.news1.kr/local/gwangju-jeonnam/6397201",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhSW49dEktH/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/chosun",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-12",
+   "name": "삼육대학교",
+   "campus": null,
+   "region": "서울",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 15:00",
+   "time": "15:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 15:00 · 학생총회",
+   "summary": "비상대책위원회가 장소를 선교70주년기념관 대강당으로 안내했습니다. 24일 15시까지 재학생 382명의 서명을 확인해 소집 기준 270명을 넘겼습니다. 연서명은 25일 23시 59분 마감하며 소집 공고는 26일에 게시할 예정입니다. 개회 정족수는 539명입니다.",
+   "sources": [
+    {
+     "label": "수정 의결·일시와 장소",
+     "url": "https://www.instagram.com/p/DhVop8sRdQo/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 검토 결과",
+     "url": "https://www.instagram.com/p/DhU8CRLxPmb/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 · 네이버 로그인",
+     "url": "https://naver.me/GQGnhdbf",
+     "type": "aggregator"
+    },
+    {
+     "label": "학생총회 현황표",
+     "url": "https://krassemble.org/syu",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-13",
+   "name": "대구한의대학교",
+   "campus": null,
+   "region": "경북",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 15:00",
+   "time": "15:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 15:00 · 학생총회",
+   "summary": "대법원장 탄핵소추 관련 학생총회입니다. 총학생회는 개회 정족수를 전체 회원의 2분의 1에서 10분의 1로 낮추는 회칙 개정안을 공개했습니다. 개정안의 의결 여부와 장소는 확인되지 않았습니다.",
+   "sources": [
+    {
+     "label": "뉴스1 소집 일정과 회칙 개정안",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6398893",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-14",
+   "name": "연세대학교",
+   "campus": "미래캠퍼스",
+   "region": "강원",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 16:00",
+   "time": "16:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 16:00 · 비상학생총회",
+   "summary": "정의관 대강당. 정회원과 준회원 1,000명 이상이 출석해야 개회합니다. 연서명 참여자가 800명을 넘었고 24일 중앙운영위원회가 비상학생총회 소집을 의결했습니다.",
+   "sources": [
+    {
+     "label": "비상학생총회 의장 공지",
+     "url": "https://www.instagram.com/p/DhVbNdLTOmM/",
+     "type": "instagram"
+    },
+    {
+     "label": "연합뉴스 소집 의결 보도",
+     "url": "https://www.yna.co.kr/view/AKR20261224152600062",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-15",
+   "name": "경인교육대학교",
+   "campus": null,
+   "region": "인천",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 16:00",
+   "time": "16:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 16:00 · 학생총회",
+   "summary": "인천캠퍼스와 온라인(Zoom)에서 진행합니다. 개회 정족수는 449명입니다. 참여 사전 조사와 발언 신청은 27일 23시 59분까지 받습니다. 참여 사전 신청 없이도 참석할 수 있습니다.",
+   "sources": [
+    {
+     "label": "소집 공고",
+     "url": "https://www.instagram.com/p/DhVi35kpzFv/",
+     "type": "instagram"
+    },
+    {
+     "label": "사전 신청 안내",
+     "url": "https://www.instagram.com/p/DhVi_mbo8cg/",
+     "type": "instagram"
+    },
+    {
+     "label": "참여 사전 조사",
+     "url": "https://forms.gle/8m1CkfW8wCk2McPz6",
+     "type": "survey"
+    },
+    {
+     "label": "발언 신청",
+     "url": "https://forms.gle/xPwv1XUS5GHBmaPE8",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-16",
+   "name": "한성대학교",
+   "campus": null,
+   "region": "서울",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 17:00",
+   "time": "17:00",
+   "iso_datetime": "2026-12-28T17:00:00+09:00",
+   "schedule_label": "12월 28일(월) 오후 5시 학생총회",
+   "summary": "낙산관 체육관에서 열립니다. 개회 정족수는 669명입니다. 탄핵소추 규탄 결의와 후속 조치에 관한 권한을 중앙운영위원회에 맡길지 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/hansung_student/p/DhP8OW8mecP/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-17",
+   "name": "광운대학교",
+   "campus": null,
+   "region": "서울",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 17:00",
+   "time": "17:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 17:00 · 학생총회",
+   "summary": "동해문화예술관 대극장. 학생총회 현황 기록에 수록된 긴급 소집 공고 기준입니다.",
+   "sources": [
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/kw",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-18",
+   "name": "한국기술교육대학교",
+   "campus": null,
+   "region": "충남",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 17:00",
+   "time": "17:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 17:00 · 학생총회",
+   "summary": "제1캠퍼스 담헌실학관 담헌홀. 개회 정족수는 762명입니다. 24일 소집 요구 조사에서 전체 응답 729건 중 재학·초과학기생 응답은 645건이었고, 이 중 615명이 총회가 필요하다고 답했습니다. 총회에서는 탄핵소추안 통과 규탄 결의와 후속 조치 권한 위임을 표결합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhUsfYVyR2m/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 요구 조사 결과",
+     "url": "https://www.instagram.com/p/DhUq0ijn0Er/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-19",
+   "name": "동의대학교",
+   "campus": null,
+   "region": "부산",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 17:00",
+   "time": "17:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 17:00 · 학생총회",
+   "summary": "지천관 앞. 개회 정족수는 2,577명입니다. 23일 21시 15분 연서명 1,504명으로 발의 요건 1,500명을 넘겼습니다. 연서명은 24일 23시 59분까지 받습니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/deu_synergy/p/DhSvX1riSiN/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/deu_synergy/p/DhSogbyICbG/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/deu",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-20",
+   "name": "한국과학기술원(KAIST)",
+   "campus": null,
+   "region": "대전",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 17:00",
+   "time": "17:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 17:00 · 학생총회",
+   "summary": "대강당(E15)에서 열립니다. 510명 이상 출석하면 개회합니다. 안건을 의결하려면 638명 이상 출석하고 출석자 과반수가 찬성해야 합니다.",
+   "sources": [
+    {
+     "label": "비상학생총회 소집 공고",
+     "url": "https://www.instagram.com/p/DhVmXTmPpq6/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황표",
+     "url": "https://krassemble.org/kaist",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-21",
+   "name": "강원대학교",
+   "campus": "춘천캠퍼스",
+   "region": "강원",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": "2026-12-28T18:00:00+09:00",
+   "schedule_label": "12월 28일(월) 오후 6시 학생총회",
+   "summary": "735명이 참여한 소집 연서가 22일 접수됐습니다. 대운동장에서 탄핵소추 규탄 결의와 후속 행동의 비상대책위원회 위임을 논의합니다. 개회 정족수는 1,432명입니다. 12시부터 18시까지 백록관·한울관·천지관에 실내 대기 장소를 운영합니다.",
+   "sources": [
+    {
+     "label": "비대위 대기 장소 안내",
+     "url": "https://www.instagram.com/p/DhaleegI5hG/",
+     "type": "instagram"
+    },
+    {
+     "label": "비상대책위원회 소집 공고",
+     "url": "https://www.instagram.com/knuch_2026/p/DhQXTklo39v/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 보도",
+     "url": "https://www.yna.co.kr/view/AKR20261222091800062",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-22",
+   "name": "강원대학교",
+   "campus": "삼척·도계캠퍼스",
+   "region": "강원",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 임시 전체학생총회",
+   "summary": "삼척캠퍼스 그린에너지관 3층 국제회의실. 전국 학생총회 현황표에 따르면 두 캠퍼스의 개회 정족수는 482명입니다. 춘천캠퍼스와 별도로 학생 의견을 모으며, 중앙자치위원회가 후속 사항을 심의합니다.",
+   "sources": [
+    {
+     "label": "전국 학생총회 현황표",
+     "url": "https://krassemble.org/kangwon-samcheok",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-23",
+   "name": "강원대학교",
+   "campus": "원주캠퍼스",
+   "region": "강원",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 학생총회",
+   "summary": "태화홀(W2)에서 열립니다. 개회 정족수는 184명입니다. 탄핵소추 규탄 결의와 후속 대응의 중앙운영위원회 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "원주캠퍼스 소집 공고",
+     "url": "https://www.instagram.com/p/DhVALZvPs6V/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-24",
+   "name": "경희대학교",
+   "campus": "국제캠퍼스",
+   "region": "경기",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 긴급 학생총회",
+   "summary": "국제캠퍼스 선승관. 입장과 출석 등록은 16시에 시작합니다. 25일 긴급 임시 확대운영위원회에서 소집과 안건 상정을 의결했습니다. 안건 표결은 학생총회에서 진행합니다.",
+   "sources": [
+    {
+     "label": "국제캠퍼스 총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhXZ-jqEh80/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 추진 경과",
+     "url": "https://www.fnnews.com/news/202612222034426122",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-25",
+   "name": "국립부경대학교",
+   "campus": "대연캠퍼스",
+   "region": "부산",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 오후 6시 학생총회",
+   "summary": "소집에 필요한 유효 서명 1,432명을 확보했습니다. 대연캠퍼스 잔디광장에서 학부 재학생 1,432명 이상이 출석하면 개회합니다. 탄핵소추 규탄 결의와 후속 대응 위임을 논의합니다. 추가 연서명은 24일까지 받습니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/27th_selection/p/DhP8t1iSKOB/",
+     "type": "instagram"
+    },
+    {
+     "label": "요건 충족 안내",
+     "url": "https://www.instagram.com/27th_selection/p/DhP7I7dmBRE/",
+     "type": "instagram"
+    },
+    {
+     "label": "추가 연서명 · 학교 계정 로그인",
+     "url": "https://forms.gle/y4ipUy1RiLNStpp98",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-26",
+   "name": "경성대학교",
+   "campus": null,
+   "region": "부산",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 학생총회",
+   "summary": "제2호관 자연관 주차장. 24일 13시 30분 소집 기준인 621명 이상이 서명해 연서명을 조기 종료했습니다. 개회에는 1,242명 이상 출석이 필요합니다. 탄핵소추안 가결 규탄 결의와 후속 대응의 중앙운영위원회 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 반입 금지 물품 안내",
+     "url": "https://www.instagram.com/p/DhaKuFtoMQE/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/ksu43rd/p/DhUXnQkvGgb/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 조기 종료",
+     "url": "https://www.instagram.com/ksu43rd/p/DhUXe5-INem/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-27",
+   "name": "전북대학교",
+   "campus": null,
+   "region": "전북",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 오후 6시 전체학생총회",
+   "summary": "역사의광장에서 탄핵소추 규탄 결의와 후속 대응 위임을 논의합니다. 전체학생대표자회의에서 소집을 의결했습니다.",
+   "sources": [
+    {
+     "label": "공감신문 보도",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=890047",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-28",
+   "name": "국립금오공과대학교",
+   "campus": null,
+   "region": "경북",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 학생총회",
+   "summary": "야외공연장. 오후 4시 30분부터 입장하며 개회 정족수는 437명입니다.",
+   "sources": [
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/kumoh",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-29",
+   "name": "동명대학교",
+   "campus": null,
+   "region": "부산",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 학생총회",
+   "summary": "동명스타디움. 개회 정족수는 648명입니다.",
+   "sources": [
+    {
+     "label": "국제신문 보도",
+     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.22008008075",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhSBU1DO3fL/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/tu",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-30",
+   "name": "총신대학교",
+   "campus": null,
+   "region": "서울",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 학생총회",
+   "summary": "운영위원회가 소집한 학생총회 임시회입니다. 장소는 확인 중입니다.",
+   "sources": [
+    {
+     "label": "국민일보 보도",
+     "url": "https://www.kmib.co.kr/article/20261222501861",
+     "type": "news"
+    },
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/chongshin",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-31",
+   "name": "대구대학교",
+   "campus": null,
+   "region": "경북",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 긴급 학생총회",
+   "summary": "자유광장. 24일 중앙운영위원회가 소집을 의결했습니다. 탄핵소추안 가결 규탄 결의와 시국선언문 작성·발표 권한의 운영위원회 위임을 논의합니다. 총학생회가 공개한 시국선언문은 총회 의결 전 초안입니다.",
+   "sources": [
+    {
+     "label": "시국선언문 초안과 설명",
+     "url": "https://www.instagram.com/p/DhUlJGwIx0x/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 소집 공고",
+     "url": "https://www.instagram.com/p/DhUZd6EhZwI/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-32",
+   "name": "한국공학대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 비상학생총회",
+   "summary": "공학관 E동 대강당. 17시부터 입장과 출석 확인을 시작합니다. 대법원장 탄핵소추안 가결 규탄 결의와 후속 행동의 중앙운영위원회 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhVopaHGJzh/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 안내",
+     "url": "https://www.instagram.com/p/DhVsatLJNpK/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-33",
+   "name": "인제대학교",
+   "campus": null,
+   "region": "경남",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 학생총회",
+   "summary": "김해캠퍼스 대운동장. 24일 19시 14분 기준 총의 조사 응답 746명 중 유효 인원은 727명으로 소집 기준 644명을 넘겼습니다. 개회에는 1,288명이 필요합니다.",
+   "sources": [
+    {
+     "label": "소집 공고",
+     "url": "https://www.instagram.com/p/DhVMQimzp-g/",
+     "type": "instagram"
+    },
+    {
+     "label": "총의 조사 집계",
+     "url": "https://www.instagram.com/p/DhVL4N6k_i-/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-34",
+   "name": "서경대학교",
+   "campus": null,
+   "region": "서울",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:00 · 학생총회",
+   "summary": "수인관에서 18시부터 입장합니다. 재학생 1,600명 이상이 참석하면 개회합니다.",
+   "sources": [
+    {
+     "label": "전체학생총회 소집 공고",
+     "url": "https://www.instagram.com/p/DhU85EOPx0w/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-35",
+   "name": "경북대학교",
+   "campus": null,
+   "region": "대구",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:30",
+   "time": "18:30",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 오후 6시 30분 학생총회",
+   "summary": "대구캠퍼스 대운동장에 17시 30분부터 입장합니다. 28일 8시 35분 기준 사전 신청은 4,363명입니다. 개회하려면 회원 2,000명 이상이 현장에 참석해야 합니다. 탄핵소추안 가결 규탄과 학생사회의 의사표명 왜곡·정치적 도구화 규탄을 각각 논의합니다. 현장에서 크누피아에 로그인하고 체크인을 마친 회원만 전자 기명투표에 참여할 수 있습니다.",
+   "sources": [
+    {
+     "label": "총학생회 버스 운행 안내",
+     "url": "https://www.instagram.com/p/DhdOJORo9wJ/",
+     "type": "instagram"
+    },
+    {
+     "label": "중앙운영위원회 표결 방식 안내",
+     "url": "https://www.instagram.com/p/DhcgC79NmgP/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 회순·입장 일정",
+     "url": "https://www.instagram.com/p/DhcLmuGo94Q/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 사전 신청·입장 안내",
+     "url": "https://knu1228.netlify.app/",
+     "type": "aggregator"
+    },
+    {
+     "label": "소집 공고와 안건",
+     "url": "https://www.instagram.com/knu_ch/p/DhQvU43BQJJ/",
+     "type": "instagram"
+    },
+    {
+     "label": "공감신문 보도",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=890047",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-36",
+   "name": "인천대학교",
+   "campus": null,
+   "region": "인천",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:30",
+   "time": "18:30",
+   "iso_datetime": "2026-12-28T18:30:00+09:00",
+   "schedule_label": "12월 28일(월) 오후 6시 30분 전체학생총회",
+   "summary": "교내 23호관 대강당에서 대법원장 탄핵소추 규탄 결의안 등을 논의합니다. 소집 요구에 1,021명이 서명해 기준 500명을 넘겼습니다. 개회에는 회원 1,000명 이상, 의결에는 출석 회원 과반수의 찬성이 필요합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/43inu_council/p/DhSOCMMzkSi/",
+     "type": "instagram"
+    },
+    {
+     "label": "뉴시스 소집 일정",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921773",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-37",
+   "name": "상명대학교",
+   "campus": "서울캠퍼스",
+   "region": "서울",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:30",
+   "time": "18:30",
+   "iso_datetime": "2026-12-28T18:30:00+09:00",
+   "schedule_label": "12월 28일(월) 오후 6시 30분 학생총회 · 온·오프라인 병행",
+   "summary": "서울캠퍼스 체육관에서 17시 30분부터 입장합니다. 사전 조사에서 1,668명이 참여 의사를 밝혔고, 중앙운영위원회는 온라인 참여를 도입해 개최를 결정했습니다. 온라인 참석자는 사전 조사와 별도로 신청해야 합니다. 개회 정족수는 1,907명입니다. 탄핵소추 규탄 결의와 후속 행동의 차기 중앙운영위원회 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "온라인 참석 신청 안내",
+     "url": "https://www.instagram.com/p/Dhd81D3kyV3/",
+     "type": "instagram"
+    },
+    {
+     "label": "입장 안내",
+     "url": "https://www.instagram.com/p/Dhd86mVE-o_/",
+     "type": "instagram"
+    },
+    {
+     "label": "안건·진행 방식",
+     "url": "https://www.instagram.com/p/Dhd86WEE83r/",
+     "type": "instagram"
+    },
+    {
+     "label": "개최 결정 공지",
+     "url": "https://www.instagram.com/p/DhaPi5gT2KX/",
+     "type": "instagram"
+    },
+    {
+     "label": "장소 변경 공지",
+     "url": "https://www.instagram.com/p/DhW_lTDkyr7/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 공고 캡처",
+     "url": "https://www.fmkorea.com/10682323699",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-38",
+   "name": "상명대학교",
+   "campus": "천안캠퍼스",
+   "region": "충남",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 18:30",
+   "time": "18:30",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 18:30 · 학생총회 · 온·오프라인 병행",
+   "summary": "천안캠퍼스 계당관으로 장소가 변경됐습니다. 사전 조사에 1,215명이 응답했고 중앙운영위원회는 온·오프라인 병행 개최를 결정했습니다. 개회에는 정회원 3분의 1 이상 출석, 의결에는 출석 정회원 3분의 2 이상 찬성이 필요합니다. 교육방송국 중계는 16시 30분에 시작합니다.",
+   "sources": [
+    {
+     "label": "장소 변경 공지",
+     "url": "https://www.instagram.com/p/Dhbtm1UFqN8/",
+     "type": "instagram"
+    },
+    {
+     "label": "개최 결정과 사전 조사 결과",
+     "url": "https://www.instagram.com/p/DhaXJq2y_74/",
+     "type": "instagram"
+    },
+    {
+     "label": "교육방송국 중계 안내",
+     "url": "https://www.instagram.com/p/DhclQ3vFiIk/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhRs3nDgeF4/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/smu-cheonan",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-39",
+   "name": "한국교원대학교",
+   "campus": null,
+   "region": "충북",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 19:00",
+   "time": "19:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 28일(월) 19:00 · 임시 학생총회",
+   "summary": "제1학생회관 소극장과 온라인 Zoom에서 동시에 열립니다. 23일 296명의 소집 요구가 접수됐습니다. 확대운영위원회는 별도 의견 공개문 초안을 폐기하고 헌정질서 훼손 규탄 결의와 후속 행동 위임을 총회에 올리기로 했습니다. 총회가 무산되면 21시에 온라인 전체학생대표자회의를 엽니다.",
+   "sources": [
+    {
+     "label": "확대운영위원회 회의록 3~4쪽",
+     "url": "https://www.instagram.com/p/DhTN88EGQjC/",
+     "type": "instagram"
+    },
+    {
+     "label": "전국 학생총회 현황표",
+     "url": "https://krassemble.org/knue",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-40",
+   "name": "부산가톨릭대학교",
+   "campus": null,
+   "region": "부산",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 19:00",
+   "time": "19:00",
+   "iso_datetime": "2026-12-28T19:00:00+09:00",
+   "schedule_label": "12월 28일(월) 오후 7시 학생총회",
+   "summary": "학생회관 4층 대강당에서 탄핵소추안 가결 규탄 결의와 후속 대응을 총학생회에 맡길지 표결합니다. 개회 정족수는 재적생 6분의 1인 641명입니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhRyDIeSanT/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-41",
+   "name": "계명대학교",
+   "campus": null,
+   "region": "대구",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 14:00",
+   "time": "14:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 14:00 · 학생총회",
+   "summary": "성서캠퍼스 체육관. 소집 요구에 1,609명이 서명했고 24일 19시 중앙운영위원회와 총대의원회 상임위원회가 소집을 의결했습니다.",
+   "sources": [
+    {
+     "label": "소집 공고",
+     "url": "https://www.instagram.com/p/DhVJhZOEXUO/",
+     "type": "instagram"
+    },
+    {
+     "label": "연합뉴스 연서명 보도",
+     "url": "https://www.yna.co.kr/view/AKR20261223157000053",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-42",
+   "name": "울산대학교",
+   "campus": null,
+   "region": "울산",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 15:00",
+   "time": "15:00 입장",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 15시 입장 시작 · 긴급 학생총회",
+   "summary": "울산대학교 중앙정원에서 열립니다. 15시는 입장 시작 시각이며 개회 시각은 별도로 명시되지 않았습니다. 25일 23시 59분 마감한 의견 조사에서 총학생회는 전체 응답 2,183명 중 규탄에 1,864명, 총회 개최에 1,900명이 찬성했다고 밝혔습니다. 두 문항 모두 찬성·반대·무효 합계는 2,179명으로 전체 응답보다 4명 적습니다.",
+   "sources": [
+    {
+     "label": "총학생회 긴급 소집 공고",
+     "url": "https://www.instagram.com/p/DhZ7CyGgUAJ/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 조사 결과와 일정 예고",
+     "url": "https://www.instagram.com/p/DhYR5KAzCAb/",
+     "type": "instagram"
+    },
+    {
+     "label": "설문 안내",
+     "url": "https://www.instagram.com/p/DhSQXtsE-0E/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-43",
+   "name": "충북대학교",
+   "campus": null,
+   "region": "충북",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 16:00",
+   "time": "16:00",
+   "iso_datetime": "2026-12-29T16:00:00+09:00",
+   "schedule_label": "12월 29일(화) 오후 4시 학생총회",
+   "summary": "교내 대운동장에서 탄핵소추 규탄 결의안을 표결합니다. 개회 정족수는 1,780명이며 가결에는 참석자 3분의 2 이상이 찬성해야 합니다. 소집 요구 연서명에는 약 820명이 참여했습니다.",
+   "sources": [
+    {
+     "label": "천지일보 총학생회장 인터뷰",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3459760",
+     "type": "news"
+    },
+    {
+     "label": "연합뉴스 연서명 보도",
+     "url": "https://www.yna.co.kr/view/AKR20261222171600064",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-44",
+   "name": "홍익대학교",
+   "campus": "세종캠퍼스",
+   "region": "세종",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 16:00",
+   "time": "16:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 16:00 · 학생총회",
+   "summary": "세종캠퍼스 L동 신체육관. 중앙운영위원회가 소집을 의결했습니다. 521명 이상 출석으로 개회하고 출석자 과반수 찬성으로 의결합니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhUuXnIIw0W/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-45",
+   "name": "가천대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 17:00",
+   "time": "17:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 오후 5시 · 양 캠퍼스 공동 학생총회",
+   "summary": "글로벌캠퍼스 종합운동장에서 오후 4시부터 입장합니다. 재적 22,246명 중 개회 정족수는 2,225명입니다. 탄핵소추 규탄과 후속 대응 위임을 표결합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/42nd_gcu_you/p/DhSfqCtB1FG/",
+     "type": "instagram"
+    },
+    {
+     "label": "서울경제 보도",
+     "url": "https://www.sedaily.com/article/20130496?ref=naver",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-46",
+   "name": "서울신학대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 17:00",
+   "time": "17:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 17:00 · 긴급 학생총회",
+   "summary": "성결인의 집 3층 대강당. 총학생회장이 긴급 소집을 공고했습니다. 별도 연서명은 총회 참여 의사를 확인하기 위한 절차입니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhWkuJso3Vc/",
+     "type": "instagram"
+    },
+    {
+     "label": "참여 의사 연서명 · 구글 로그인",
+     "url": "https://forms.gle/RvaFYajUWHybTiHY9",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-47",
+   "name": "신한대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 17:00",
+   "time": "17:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 17:00 · 학생총회",
+   "summary": "의정부캠퍼스 체육관. 개회 정족수는 800명입니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhSUAqak6PY/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/shinhan",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-48",
+   "name": "부산외국어대학교",
+   "campus": null,
+   "region": "부산",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 17:00",
+   "time": "17:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 17시 · 긴급 전체학생총회",
+   "summary": "메모리얼 광장(중앙분수대)에서 열립니다. 재적 정회원 6,136명 중 614명 이상이 참석해야 개회합니다. 대법원장 탄핵소추안 가결 규탄 결의와 후속 행동의 중앙운영위원회 위임이 안건입니다. 26일 14시 기준 소집 연서명은 757명이었습니다.",
+   "sources": [
+    {
+     "label": "긴급 소집 공고",
+     "url": "https://www.instagram.com/p/Dhaxh5mM4gw/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 소집 요건 충족 안내",
+     "url": "https://www.instagram.com/p/DhZ0PJLmCs_/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 안내",
+     "url": "https://www.instagram.com/p/DhVCq9SGPpL/",
+     "type": "instagram"
+    },
+    {
+     "label": "총의 조사 결과",
+     "url": "https://www.instagram.com/p/DhVhB2WGIry/",
+     "type": "instagram"
+    },
+    {
+     "label": "앞선 유효 서명 집계",
+     "url": "https://www.instagram.com/p/DhYVCUZmO0F/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-49",
+   "name": "국립한밭대학교",
+   "campus": null,
+   "region": "대전",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 오후 6시 · 학생총회",
+   "summary": "도서관 앞 혜움광장에서 열립니다. 대표자회의 의결과 300명 연서명 요건을 충족했으며 개회 정족수는 794명입니다.",
+   "sources": [
+    {
+     "label": "대전일보 소집 보도",
+     "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2322937",
+     "type": "news"
+    },
+    {
+     "label": "뉴스1 보도",
+     "url": "https://www.news1.kr/local/daejeon-chungnam/6397208",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-50",
+   "name": "동서대학교",
+   "campus": null,
+   "region": "부산",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 18:00 · 학생총회",
+   "summary": "산학협력관 대강당에서 대법원장 탄핵소추안 가결 규탄과 후속 대응의 중앙운영위원회 위임을 논의합니다. 의결에는 재학생 7,738명 중 774명 이상 출석과 출석자 과반 찬성이 필요합니다. 앞선 총의 조사에서는 응답 942건 중 재학생 856명의 응답을 집계했습니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhZ0qAattnF/",
+     "type": "instagram"
+    },
+    {
+     "label": "총의 조사 결과",
+     "url": "https://www.instagram.com/p/DhXwVU8BuIr/",
+     "type": "instagram"
+    },
+    {
+     "label": "조사 안내",
+     "url": "https://www.instagram.com/p/DhRrukFH2pT/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-51",
+   "name": "명지대학교",
+   "campus": "인문캠퍼스",
+   "region": "서울",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:00",
+   "time": "18:00",
+   "iso_datetime": "2026-12-29T18:00:00+09:00",
+   "schedule_label": "12월 29일(화) 오후 6시 학생총회",
+   "summary": "인문캠퍼스 운동장에서 탄핵소추 규탄 결의와 후속 조치를 논의합니다. 정회원 20분의 1 이상이 출석해야 열리며, 출석 정회원 과반수의 찬성으로 의결합니다.",
+   "sources": [
+    {
+     "label": "전체학생총회 소집 공고",
+     "url": "https://www.instagram.com/p/DhOv5PxT49b/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-52",
+   "name": "대진대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 18:00 · 비상학생총회",
+   "summary": "교내 체육관. 개회 정족수는 631명입니다. 학생총회 의장이 회칙 제22조에 따라 소집했습니다. 별도로 진행한 소집 요구 연서명에는 25일 14시 기준 818명이 참여했습니다.",
+   "sources": [
+    {
+     "label": "인천일보 소집 공고 보도",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340177",
+     "type": "news"
+    },
+    {
+     "label": "한겨레 연서명 경과",
+     "url": "https://www.hani.co.kr/arti/area/capital/1293665.html",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-53",
+   "name": "진주교육대학교",
+   "campus": null,
+   "region": "경남",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 18:00 · 학생총회",
+   "summary": "대강당과 줌(Zoom)에서 동시에 진행합니다. 온라인 참석은 사전 신청자에게만 허용됩니다. 25일 2시 기준 유효 서명 109명으로 소집 요건을 충족했습니다. 개회에는 회원 4분의 1 이상이 출석해야 합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhWhFvKhvOx/",
+     "type": "instagram"
+    },
+    {
+     "label": "유효 서명 확인",
+     "url": "https://www.instagram.com/p/DhWhA8hgV9G/",
+     "type": "instagram"
+    },
+    {
+     "label": "27일까지 연서명 안내",
+     "url": "https://www.instagram.com/p/DhUKaA4FOIx/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-54",
+   "name": "충남대학교",
+   "campus": null,
+   "region": "대전",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:00",
+   "time": "18:00",
+   "iso_datetime": "2026-12-29T18:00:00+09:00",
+   "schedule_label": "12월 29일(화) 오후 6시 학생총회",
+   "summary": "정심화 광장(정심화홀·백마홀 앞)에서 탄핵소추 규탄 결의와 후속 대응의 중앙운영위원회 위임을 논의합니다. 개회 정족수는 1,653명이며 의결에는 참석 정회원 과반수의 찬성이 필요합니다. 23일 오전 11시 기준 소집 요구 온라인 연서명에 참여한 사람 중 1,890명의 서명이 유효해 소집 기준인 1,000명을 넘겼습니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/cnu_student_council/p/DhRndEWnbXS/",
+     "type": "instagram"
+    },
+    {
+     "label": "온라인 연서 최종 결과",
+     "url": "https://www.instagram.com/cnu_student_council/p/DhRnU50neq-/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-55",
+   "name": "한양대학교",
+   "campus": "ERICA캠퍼스",
+   "region": "경기",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 오후 6시 · 학생총회",
+   "summary": "학생복지관 앞 민주광장에서 열립니다. 재적 14,858명 중 개회 정족수는 1,486명입니다.",
+   "sources": [
+    {
+     "label": "서울경제 보도",
+     "url": "https://www.sedaily.com/article/20130496?ref=naver",
+     "type": "news"
+    },
+    {
+     "label": "연합뉴스 보도",
+     "url": "https://www.yna.co.kr/view/AKR20261223176951061",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-56",
+   "name": "국민대학교",
+   "campus": null,
+   "region": "서울",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 18:00 · 학생총회",
+   "summary": "교내 대운동장. 대법원장 탄핵소추 관련 안건을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhSUdhKARfZ/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/kookmin",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-57",
+   "name": "한남대학교",
+   "campus": null,
+   "region": "대전",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 18:00 · 임시 학생총회",
+   "summary": "추위로 인한 안전사고를 예방하기 위해 30일 대운동장 일정을 하루 앞당겨 실내로 옮겼습니다. 먼저 성지관으로 모이고, 만석이면 56주년기념관 1층 서의필홀로 안내합니다. 두 회의장은 실시간으로 연결합니다. 25일 11시 30분 기준 1,094명이 서명해 재소집 기준 1,071명을 넘겼습니다. 개회에는 2,141명 이상 출석, 의결에는 출석 인원의 3분의 2 이상 찬성이 필요합니다.",
+   "sources": [
+    {
+     "label": "중앙운영위원회 일정·장소 변경 공지",
+     "url": "https://www.instagram.com/p/DhaUnMyGO43/",
+     "type": "instagram"
+    },
+    {
+     "label": "변경 전 소집 공고",
+     "url": "https://www.instagram.com/p/DhXPwcjpFtO/",
+     "type": "instagram"
+    },
+    {
+     "label": "재소집 요건 충족 안내",
+     "url": "https://www.instagram.com/p/DhWuVWTGAoW/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-58",
+   "name": "한세대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 18시 · 본관 HMG홀",
+   "summary": "26일 23시 59분까지 332명이 연서명해 총학생회가 소집했습니다. 17시 30분부터 출석을 등록하고 정회원 212명 이상이 참석하면 개회합니다. 탄핵소추안 가결 규탄 결의와 후속 대응 의결권 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhcVvDOgiWn/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 안내",
+     "url": "https://www.instagram.com/p/DhS5PnIo4Mf/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-59",
+   "name": "국립경국대학교",
+   "campus": null,
+   "region": "경북",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:30",
+   "time": "18:30",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 18:30 · 학생총회",
+   "summary": "재학생 356명의 연서로 소집됐습니다. 중앙광장에서 규탄 결의와 후속 조치 위임을 논의합니다. 개회 기준은 재적회원 10분의 1, 의결 기준은 출석회원 3분의 2 이상 찬성입니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhVFXu9vGLZ/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-60",
+   "name": "가톨릭대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 19:00",
+   "time": "19:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 오후 7시 학생총회",
+   "summary": "22일 확대운영위원회가 소집 연서를 승인했습니다. 성심교정 콘서트홀에서 탄핵소추안 통과 규탄과 결의 결과에 따른 후속 행동 위임을 논의합니다. 18시부터 입장하며 트리니티 앱 학적 화면과 사진이 있는 학생증 또는 신분증을 함께 제시해야 합니다. 개의 정족수는 836명입니다. 자유발언은 28일 23시 59분까지 사전 신청할 수 있습니다.",
+   "sources": [
+    {
+     "label": "총학생회 입장·본인 확인 안내",
+     "url": "https://www.instagram.com/p/DhcOdA9gHHZ/",
+     "type": "instagram"
+    },
+    {
+     "label": "총회 출석·안건 현황",
+     "url": "https://cuk-general-assembly.pages.dev/",
+     "type": "aggregator"
+    },
+    {
+     "label": "총학생회 웹사이트 안내",
+     "url": "https://www.instagram.com/p/DhaSD6UgFRm/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/cuk_student/p/DhQB8KCgRaa/",
+     "type": "instagram"
+    },
+    {
+     "label": "확대운영위원회 의결 결과",
+     "url": "https://www.instagram.com/cuk_student/p/DhPlJJJEqsx/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-61",
+   "name": "한국항공대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 19:00",
+   "time": "19:00",
+   "iso_datetime": "2026-12-29T19:00:00+09:00",
+   "schedule_label": "12월 29일(화) 오후 7시 학생총회",
+   "summary": "회원 400명 이상의 연서로 소집을 의결했습니다. 교내 대강당에서 탄핵소추 규탄 결의와 후속 행동의 중앙운영위원회 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/kau_students/p/DhPicdno3E9/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-62",
+   "name": "서울교육대학교",
+   "campus": null,
+   "region": "서울",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 20:00",
+   "time": "20:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 29일(화) 20:00 · 전체학생총회",
+   "summary": "종합문화관. 25일 20시 기준 유효 연서명 311명으로 소집 기준 300명을 넘었습니다. 재적 1,239명 중 310명 이상이 출석하면 개회합니다. 규탄 결의와 후속 행동의 중앙운영위원회 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhXwyoYPv02/",
+     "type": "instagram"
+    },
+    {
+     "label": "유효 연서명 집계",
+     "url": "https://www.instagram.com/p/DhXwbAPj5OC/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-63",
+   "name": "홍익대학교",
+   "campus": "서울캠퍼스",
+   "region": "서울",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 20:00",
+   "time": "20:00",
+   "iso_datetime": "2026-12-29T20:00:00+09:00",
+   "schedule_label": "12월 29일(화) 오후 8시 전체학생총회",
+   "summary": "기상 악화로 서울캠퍼스 체육관으로 장소가 변경됐으며 오후 7시 30분부터 입장합니다. 대법원장 탄핵소추안 통과를 규탄할지, 후속 행동을 중앙운영위원회에 맡길지 표결합니다.",
+   "sources": [
+    {
+     "label": "총학생회 장소 변경 공고",
+     "url": "https://www.instagram.com/p/DhVPsKvxJzB/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/hiu_student_council/p/DhNu6Uuxi3i/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-64",
+   "name": "울산과학기술원(UNIST)",
+   "campus": null,
+   "region": "울산",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 20:00",
+   "time": "20:00",
+   "iso_datetime": "2026-12-29T20:00:00+09:00",
+   "schedule_label": "12월 29일(화) 오후 8시 비상학생총회",
+   "summary": "교내 스포츠센터 실내체육관에서 대법원장 탄핵소추 규탄 입장 채택과 후속 대응의 결정·집행 권한을 중앙비상대책위원회와 전체학생대표자회의에 위임하는 안건을 논의합니다. 소집에 동의한 유효 서명은 125명으로 기준 122명을 넘겼습니다. 개회하려면 학부생 306명 이상이 현장에 참석해야 합니다. 앞선 의견수렴에서 학부생 362명 중 328명(90.6%)이 총학생회의 추가 대응에 동의했습니다.",
+   "sources": [
+    {
+     "label": "뉴시스 상정 안건",
+     "url": "https://v.daum.net/v/20261226101241533",
+     "type": "news"
+    },
+    {
+     "label": "울산매일 소집 공고 보도",
+     "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1071987",
+     "type": "news"
+    },
+    {
+     "label": "뉴시스 정족수·의견수렴",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921824",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-65",
+   "name": "인하대학교",
+   "campus": null,
+   "region": "인천",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 21:00",
+   "time": "21:00",
+   "iso_datetime": "2026-12-29T21:00:00+09:00",
+   "schedule_label": "12월 29일(화) 오후 9시 학생총회",
+   "summary": "통일광장(비룡플라자 앞)에서 긴급 학생총회를 엽니다. 휴학생도 참석할 수 있습니다. 오후 10시까지 개회 정족수 2,532명(휴학생 포함 25,317명의 10분의 1)을 채우지 못하면 산회합니다. 탄핵소추 규탄 결의, 후속 행동 위임, 학생 일동 명의의 시국선언 채택을 각각 논의합니다. 의결에는 정회원 5분의 1 이상 출석과 과반수 찬성이 필요합니다. 앞서 22일 집계된 연서명 1,838명은 학생총투표 요구 인원입니다.",
+   "sources": [
+    {
+     "label": "뉴시스 개회 정족수",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921773",
+     "type": "news"
+    },
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhQWvBziN1Y/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총투표 연서명 보도",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044985",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-66",
+   "name": "신라대학교",
+   "campus": null,
+   "region": "부산",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 13:00",
+   "time": "13:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 13:00 · 임시 학생총회",
+   "summary": "대운동장. 개회 정족수는 1,347명입니다. 탄핵소추안 가결 규탄 결의와 후속 대응의 중앙운영위원회 위임을 논의합니다. 사전 참여 조사는 27일 23시 59분까지입니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhSmkKCTciX/",
+     "type": "instagram"
+    },
+    {
+     "label": "참여 조사 안내",
+     "url": "https://www.instagram.com/p/DhSJUYKE1k_/",
+     "type": "instagram"
+    },
+    {
+     "label": "참여 조사 · 네이버 로그인",
+     "url": "https://m.site.naver.com/2nBUw",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-67",
+   "name": "한경국립대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 13:00",
+   "time": "13:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 13:00 · 학생총회",
+   "summary": "학생회관 3층 학생극장에서 임시학생총회를 엽니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhU1rklmBXP/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-68",
+   "name": "우석대학교",
+   "campus": null,
+   "region": "전북",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 13:00",
+   "time": "13:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 13:00 · 학생총회",
+   "summary": "전주캠퍼스 농구장 예정. 총학생회는 장소가 바뀔 수 있다고 안내했습니다.",
+   "sources": [
+    {
+     "label": "총학생회 개최 안내",
+     "url": "https://www.instagram.com/p/DhX18OjID8X/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-69",
+   "name": "원광대학교",
+   "campus": null,
+   "region": "전북",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 13:00",
+   "time": "13:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 13:00 · 임시학생총회",
+   "summary": "문화체육관. 정회원 2,000명 이상이 연서명해 총학생회가 소집을 공고했습니다. 국회의 대법원장 탄핵소추안 규탄과 후속 행동의 중앙운영위원회 위임을 각각 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhYCqKpz2pR/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 요건 충족 안내",
+     "url": "https://www.instagram.com/p/DhYCU5Qkyyk/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-70",
+   "name": "협성대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 14:00",
+   "time": "14:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 14:00 · 학생총회",
+   "summary": "인문사회관 지하 1층 대강당 예정으로 장소는 변경될 수 있습니다. 재학생 확인을 거쳐 소집 요구 기준을 충족했습니다. 개회에는 현장 출석 362명 이상이 필요합니다. 탄핵소추 규탄 결의와 후속 행동 위임, 교내 화재 안전 대책을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 비상대책위원회 소집 공고",
+     "url": "https://www.instagram.com/p/DhW7C7JN94m/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 요구 현황",
+     "url": "https://www.instagram.com/p/DhWvdNuo0rZ/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-71",
+   "name": "수원대학교",
+   "campus": null,
+   "region": "경기",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 15:00",
+   "time": "15:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 15:00 · 학생총회",
+   "summary": "벨칸토아트센터 대극장. 14시부터 입장하며 개회 정족수는 1,110명입니다. 세부 안건은 확인 중입니다.",
+   "sources": [
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/suwon",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-72",
+   "name": "경상국립대학교",
+   "campus": null,
+   "region": "경남",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 15:00",
+   "time": "15:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 15:00 · 학생총회",
+   "summary": "가좌캠퍼스 대운동장에서 탄핵소추안 가결 규탄 결의와 후속 대응의 중앙운영위원회 위임을 논의합니다. 재적생 23,373명 중 4,675명 이상이 현장에 참석해야 개회하고, 참석 회원 과반수 찬성으로 의결합니다. 앞서 유효 연서명 1,991명이 소집 기준 1,168명을 넘겼습니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhaQ9H1GK87/",
+     "type": "instagram"
+    },
+    {
+     "label": "셔틀버스 안내",
+     "url": "https://www.instagram.com/p/DhaeXTTmOqt/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 추진 일정",
+     "url": "https://www.instagram.com/p/DhUrUyHIzjR/",
+     "type": "instagram"
+    },
+    {
+     "label": "서울경제 보도",
+     "url": "https://news.nate.com/view/20261224n13808",
+     "type": "news"
+    },
+    {
+     "label": "경남신문 진행 상황",
+     "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1558225",
+     "type": "news"
+    },
+    {
+     "label": "연합뉴스 보도",
+     "url": "https://www.yna.co.kr/view/AKR20261223098600052",
+     "type": "news"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-73",
+   "name": "대전대학교",
+   "campus": null,
+   "region": "대전",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 17:00",
+   "time": "17:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 17:00 · 학생총회",
+   "summary": "학생회관 선봉의 광장. 사전 조사에서 현장 참석이 가능하다고 답한 인원이 678명을 넘겨 개최가 결정됐습니다. 실제 개회에는 재적 인원의 10분의 1 이상이 출석해야 합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhW4wlMkzEA/",
+     "type": "instagram"
+    },
+    {
+     "label": "사전 수요 조사 안내",
+     "url": "https://www.instagram.com/p/DhShlSQEwKJ/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-74",
+   "name": "목원대학교",
+   "campus": null,
+   "region": "대전",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 17:00",
+   "time": "17:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 17:00 · 긴급 학생총회",
+   "summary": "소운동장에서 탄핵소추안 가결 규탄과 후속 대응의 운영위원회 위임을 논의합니다. 연서명 608명으로 소집 기준 600명을 넘겼습니다. 개회에는 회원 5분의 1 이상(1,530명), 의결에는 출석 회원 3분의 2 이상 찬성이 필요합니다.",
+   "sources": [
+    {
+     "label": "총학생회 긴급소집 공고",
+     "url": "https://www.instagram.com/p/DhZy3kaiK85/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 최종 집계",
+     "url": "https://www.instagram.com/p/DhYJGbfCzZj/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집과 개회 요건",
+     "url": "https://www.instagram.com/p/DhVIjxlkjng/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-75",
+   "name": "동국대학교",
+   "campus": "WISE캠퍼스",
+   "region": "경북",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 18시 · WISE캠퍼스 문무관",
+   "summary": "대법원장 탄핵소추안 가결 규탄 결의와 후속 대응의 중앙운영위원회 위임을 논의합니다. 사전 조사에서 약 506명이 참여 의사를 밝혔습니다. 정회원 755명의 소집 요구 기준에 못 미쳤으나 총학생회장이 회칙 제13조 제3항에 따라 소집했습니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhalCrnoXQi/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회장 설명",
+     "url": "https://www.instagram.com/p/DhaxF18n9Zn/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhQNcA5HQnL/",
+     "type": "instagram"
+    },
+    {
+     "label": "설문 · 구글 로그인",
+     "url": "https://forms.gle/zgDwcEY3oVHm8viM9",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-76",
+   "name": "고신대학교",
+   "campus": null,
+   "region": "부산",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 18시 · 영도캠퍼스 운동장",
+   "summary": "재학생과 휴학생을 대상으로 대법원장 탄핵소추안 가결 규탄 결의와 후속 대응의 중앙상임위원회 위임을 논의합니다. 재적 3,665명 중 의결 정족수는 1,833명입니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/Dhauvt_n5ED/",
+     "type": "instagram"
+    },
+    {
+     "label": "연서명 최종 보고",
+     "url": "https://www.instagram.com/p/DhasCdVn2Zj/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 중간 집계",
+     "url": "https://www.instagram.com/p/DhYBTmqyY7B/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 연서명 공지",
+     "url": "https://www.instagram.com/p/DhTOLThku6i/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 프로필",
+     "url": "https://www.instagram.com/40th_hanul/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-77",
+   "name": "국립창원대학교",
+   "campus": null,
+   "region": "경남",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 18:00 · 학생총회",
+   "summary": "교내 대운동장. 수요조사에 1,173명이 응답했습니다. 개회 정족수는 688명이며, 규탄 결의와 후속 대응 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/cwnu_studentcouncil/p/DhS5lLGTpJn/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/changwon",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-78",
+   "name": "국립한국해양대학교",
+   "campus": null,
+   "region": "부산",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 18:00 · 학생총회",
+   "summary": "아치캠퍼스 인조잔디구장에서 탄핵소추안 가결 규탄과 후속 대응의 총학생회 위임을 논의합니다. 의결에는 1,474명 이상 출석과 출석자 과반 찬성이 필요합니다. 23~25일 총학생회가 별도로 진행한 총의 조사에서 1,542명 중 1,500명의 응답이 유효했습니다. 규탄 결의에 찬성 1,397명, 반대 79명, 기권 24명입니다. 학생총회 표결은 아직 열리지 않았습니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고",
+     "url": "https://www.instagram.com/p/DhYTwMHpw5g/",
+     "type": "instagram"
+    },
+    {
+     "label": "총의 조사 결과",
+     "url": "https://www.instagram.com/p/DhYH-rGnz7t/",
+     "type": "instagram"
+    },
+    {
+     "label": "조사 안내",
+     "url": "https://www.instagram.com/p/DhQgpW2H8bg/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-79",
+   "name": "대구가톨릭대학교",
+   "campus": null,
+   "region": "경북",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 18:00 · 학생총회",
+   "summary": "24일 중앙운영위원회가 대법원장 탄핵소추안 가결과 관련해 학생총회 소집을 의결했습니다. 장소는 소운동장입니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhVJAAZy3Fv/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-80",
+   "name": "국립공주대학교",
+   "campus": null,
+   "region": "충남",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 18:00 · 학생총회",
+   "summary": "신관캠퍼스 운동장에서 열립니다. 약 1,420명이 소집을 요구했으나 재적 여부 확인과 일정 문제로 중앙운영위원 과반수의 요구에 따라 긴급 소집했습니다. 규탄 결의와 후속 대응 위임을 논의합니다.",
+   "sources": [
+    {
+     "label": "긴급 소집 공고",
+     "url": "https://www.instagram.com/p/DhVhD-GvmW2/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황표",
+     "url": "https://krassemble.org/kongju",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-81",
+   "name": "성공회대학교",
+   "campus": null,
+   "region": "서울",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 18:00 · 전체학생총회",
+   "summary": "총학생회가 정정한 장소는 존데일리홀 5층 강당입니다. 제출된 276명 중 247명의 서명이 유효해 소집 기준 224명을 넘겼습니다. 개회에는 정회원 373명 이상이 참석해야 합니다. 대법원장 탄핵소추안 가결에 대해 학생사회 명의로 입장을 밝힐지, 밝힌다면 어떤 내용으로 할지와 후속 대응을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 공고·층수 정정",
+     "url": "https://www.instagram.com/p/DhcAnPaShCe/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 유효 서명 집계",
+     "url": "https://www.instagram.com/p/DhcADFGEdO0/",
+     "type": "instagram"
+    },
+    {
+     "label": "추진단 개회 요건 안내",
+     "url": "https://www.instagram.com/p/DhcF8njB_Da/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-82",
+   "name": "경일대학교",
+   "campus": null,
+   "region": "경북",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 18:00",
+   "time": "18:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 18:00 · 학생총회",
+   "summary": "총학생회가 탄핵소추 규탄 결의와 후속 조치 권한의 중앙운영위원회 위임을 안건으로 공지했습니다. 개정 회칙에 따라 회원 10분의 1인 606명이 참석해야 개회하며, 의결에는 참석자 3분의 2 이상의 찬성이 필요합니다. 27일 21시 조사에서 참석 의사를 밝힌 506명은 사전 응답 인원입니다.",
+   "sources": [
+    {
+     "label": "총학생회 일정·안건",
+     "url": "https://www.instagram.com/p/DhdW7DHuOnq/",
+     "type": "instagram"
+    },
+    {
+     "label": "회칙 개정 공고",
+     "url": "https://www.instagram.com/p/DhdWk37ufyU/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 27일 집계",
+     "url": "https://www.instagram.com/p/Dhc8N0UuJmm/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 26일 집계",
+     "url": "https://www.instagram.com/p/DhaWpDiup87/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 25일 집계",
+     "url": "https://www.instagram.com/p/DhXyc-LOSfT/",
+     "type": "instagram"
+    },
+    {
+     "label": "24일 집계",
+     "url": "https://www.instagram.com/p/DhVNG58uQEK/",
+     "type": "instagram"
+    },
+    {
+     "label": "조사 안내",
+     "url": "https://www.instagram.com/p/DhUi-8yO-dJ/",
+     "type": "instagram"
+    },
+    {
+     "label": "설문 링크가 있는 총학생회 프로필",
+     "url": "https://www.instagram.com/kyungil_ch/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-83",
+   "name": "순천향대학교",
+   "campus": null,
+   "region": "충남",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 20:00",
+   "time": "20:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 30일(수) 20:00 · 학생총회",
+   "summary": "교내 대운동장. 대법원장 탄핵소추안 가결에 대한 규탄 결의를 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhSh9-cRs_I/",
+     "type": "instagram"
+    },
+    {
+     "label": "학생총회 현황 기록",
+     "url": "https://krassemble.org/sch",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-84",
+   "name": "장로회신학대학교",
+   "campus": null,
+   "region": "서울",
+   "date": "2026-12-31",
+   "datetime": "2026-12-31 10:00",
+   "time": "10:00",
+   "iso_datetime": null,
+   "schedule_label": "12월 31일(목) 10:00 · 학생총회",
+   "summary": "회원 100명 이상의 연서로 소집됐습니다. 미스바광장에서 결의문 채택과 후속 행동 및 연대 방안을 논의합니다.",
+   "sources": [
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhU6ZxYo5wA/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-85",
+   "name": "을지대학교",
+   "campus": null,
+   "region": "대전",
+   "date": "2027-01-02",
+   "datetime": "2027-01-02",
+   "time": "시간 미정",
+   "iso_datetime": null,
+   "schedule_label": "2027년 1월 2일(토) · 학생총회 소집 결정",
+   "summary": "12월 27일 대의원회가 소집안을 찬성 58표 · 반대 3표 · 기권 4표로 가결했습니다. 이 표결은 총회 개최 여부에 관한 것입니다. 의견 조사 응답자 864명 중 831명이 소집을 희망했고 626명이 참석 의사를 밝혔습니다. 시각과 장소는 추후 공지 예정입니다.",
+   "sources": [
+    {
+     "label": "대의원회 임시회의 결과",
+     "url": "https://www.instagram.com/p/DhbBnqbRFbx/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 공지",
+     "url": "https://www.instagram.com/p/DhQSJ0uR7CZ/",
+     "type": "instagram"
+    },
+    {
+     "label": "의견 조사 · 구글 로그인",
+     "url": "https://forms.gle/YZCbmhUDLVwF6gCq6",
+     "type": "survey"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  },
+  {
+   "id": "sch-86",
+   "name": "경남대학교",
+   "campus": null,
+   "region": "경남",
+   "date": "2027-01-04",
+   "datetime": "2027-01-04 14:00",
+   "time": "14:00",
+   "iso_datetime": null,
+   "schedule_label": "1월 4일(월) 14:00 · 학생총회",
+   "summary": "2027년 1월 4일 경남대학교 대운동장. 12월 24일 23시 05분 공개 집계에서 소집 요구 서명은 1,365명으로 마감됐습니다. 참석 예정은 685명이며, 실제 개회에는 당일 1,891명 이상이 출석해야 합니다.",
+   "sources": [
+    {
+     "label": "총학생회 소집 요건 충족 안내",
+     "url": "https://www.instagram.com/p/DhUWkiSPnlg/",
+     "type": "instagram"
+    },
+    {
+     "label": "소집 일정·현황",
+     "url": "https://ku.youth-sketch.com/",
+     "type": "aggregator"
+    },
+    {
+     "label": "R.I.P Korea · 학생총회 소집 일시 (2026-12-28 08:44 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ],
+   "last_checked": "2026-12-28"
+  }
+ ],
+ "surveys": {
+  "national": {
+   "title": "전국 대학생 총의조사",
+   "organizer": "대학생 공동행동",
+   "period": "2026-12-17 ~ 2026-12-19 23:59",
+   "participants": 13803,
+   "oppose_impeachment_pct": 94.78,
+   "state_opposition_required_pct": 84.6,
+   "participating_schools": 24,
+   "summary": "응답 13,803건 중 94.78%가 대법원장 탄핵소추에 반대. 별도 문항에서 84.6%가 전국 대학이 반대 입장을 표명해야 한다고 답함. 참여 대학 재학생·휴학생·졸업유예생이 자발적으로 응답한 결과.",
+   "steps": [
+    "공개 질의 12.15 양당 발송",
+    "총의조사 12.19 23:59까지",
+    "공동집회 12.23 신촌 → 여의도"
+   ],
+   "checked": "2026-12-25 08:17 (R.I.P Korea)",
+   "sources": [
+    {
+     "label": "공동집회 현장 보도 (노컷뉴스)",
+     "url": "https://www.nocutnews.co.kr/news/6626391",
+     "type": "news"
+    },
+    {
+     "label": "전국 조사 결과 (인뉴스24)",
+     "url": "https://www.inews24.com/view/9990131",
+     "type": "news"
+    },
+    {
+     "label": "입장 표명 문항 (세계일보)",
+     "url": "https://www.segye.com/newsView/20261223519577?OutUrl=naver",
+     "type": "news"
+    },
+    {
+     "label": "24개교 참여 보도 (에듀창)",
+     "url": "https://www.educhang.co.kr/news/articleView.html?idxno=10613",
+     "type": "news"
+    },
+    {
+     "label": "공동행동 공지 (인스타그램)",
+     "url": "https://www.instagram.com/p/DhDPf01E7XW/",
+     "type": "instagram"
+    },
+    {
+     "label": "대학별 설문 목록 (linktr.ee/suforum)",
+     "url": "https://linktr.ee/suforum",
+     "type": "aggregator"
+    },
+    {
+     "label": "민주당 답변 (인스타그램)",
+     "url": "https://www.instagram.com/p/DhDhbU5GHiQ/",
+     "type": "instagram"
+    },
+    {
+     "label": "국민의힘 답변 (인스타그램)",
+     "url": "https://www.instagram.com/p/DhDhnSbmKt3/",
+     "type": "instagram"
+    }
+   ]
+  },
+  "gachon_global": {
+   "title": "가천대학교 글로벌캠퍼스 · 학우 의견 설문",
+   "organizer": "가천대학교 총학생회",
+   "period": "2026-12-19 18:00 ~ 2026-12-22 18:00",
+   "participants": 891,
+   "oppose_impeachment_pct": 89.7,
+   "assembly_needed_pct": 79.5,
+   "summary": "응답자 891명 중 89.7%가 탄핵소추안 가결에 반대, 79.5%가 학생총회 개최가 필요하다고 답함. 총학생회가 글로벌캠퍼스 재학생에게 대법원장 탄핵소추 의견과 총학생회에 기대하는 역할을 물은 별도 조사.",
+   "checked": "2026-12-28",
+   "sources": [
+    {
+     "label": "총학생회 설문 결과 (인스타그램)",
+     "url": "https://www.instagram.com/42nd_gcu_you/p/DhR3NNNn6FI/",
+     "type": "instagram"
+    },
+    {
+     "label": "총학생회 공지 (인스타그램)",
+     "url": "https://www.instagram.com/42nd_gcu_you/p/DhIAggZgOrq/",
+     "type": "instagram"
+    },
+    {
+     "label": "R.I.P Korea · 대학별 설문 (2026-12-28 확인)",
+     "url": "https://ripkorea.com/statements/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  "campus_surveys": [
+   {
+    "school": "건국대학교",
+    "form_url": "https://forms.gle/bnTrLaDW5sVueuF59",
+    "notice_url": "https://www.instagram.com/p/DhE7LgVIOLu/",
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "경희대학교",
+    "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScsCNuU4C62aAU-ox_MNTDXiXo7KPQ8uiUd6Wehr1BAXIDQMQ/viewform?usp=header",
+    "notice_url": "https://www.instagram.com/p/DhEjbUViBML/",
+    "result_url": "https://www.instagram.com/khu_58_mate/p/DhJMEySHf0j/",
+    "result_summary": "양 캠퍼스 2,447명 참여",
+    "report_url": null
+   },
+   {
+    "school": "국립부경대학교",
+    "form_url": "https://forms.gle/gqdsUPB4Joid3gkF6",
+    "notice_url": "https://www.instagram.com/p/DhDQFFDmITq/",
+    "result_url": "https://www.instagram.com/27th_selection/p/DhMlQ8aGICn/",
+    "result_summary": "재적생 649명 참여",
+    "report_url": null
+   },
+   {
+    "school": "국립한국해양대학교",
+    "form_url": "https://forms.gle/gCFKxXqmTjqGyfiQ8",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "동국대학교",
+    "form_url": "https://forms.gle/gCBWbXJLy7Ffr87o6",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "동명대학교",
+    "form_url": null,
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": "공동행동 총의조사 참여 보도 · 대학별 응답 수 미확인",
+    "report_url": "https://www.educhang.co.kr/news/articleView.html?idxno=10613"
+   },
+   {
+    "school": "동아대학교",
+    "form_url": "https://forms.gle/LEPk69Wnpp67o3NW7",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "동의대학교",
+    "form_url": "https://forms.gle/7TrtRcZNZtWSGrLaA",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "부산대학교",
+    "form_url": "https://forms.gle/zG2C3wcQu3ozkmE86",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "서강대학교",
+    "form_url": "https://forms.gle/kCn8763rC1RQbhMs8",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "서울대학교",
+    "form_url": "https://forms.gle/rq7XYs8YzXpoFenJ6",
+    "notice_url": "https://www.instagram.com/p/DhE9GVxkgy4/",
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "서울시립대학교",
+    "form_url": "https://forms.gle/W6tCraYMGHHunLch9",
+    "notice_url": "https://www.instagram.com/p/DhDZGkyHxWq/",
+    "result_url": "https://www.instagram.com/uos_dawn_62/p/DhKrFdIH8T7/",
+    "result_summary": "796명 참여",
+    "report_url": null
+   },
+   {
+    "school": "성균관대학교",
+    "form_url": "https://forms.gle/hjHagFSg65z36tDa6",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "연세대학교",
+    "form_url": "https://forms.gle/JYb2wsbZ1cD5GMZ49",
+    "notice_url": "https://www.instagram.com/p/DhFBZojE2GD/",
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "한국외국어대학교",
+    "form_url": "https://forms.gle/f5b1MdQNAGVXM2Y77",
+    "notice_url": null,
+    "result_url": "https://www.instagram.com/hufsstudent/p/DhKsYQxIwrg/",
+    "result_summary": "서울 1,343명·글로벌 720명 참여. 응답자 2,063명 중 1,926명(93.4%)이 탄핵소추안 가결에 반대했습니다.",
+    "report_url": null
+   },
+   {
+    "school": "한동대학교",
+    "form_url": "https://forms.gle/XAfLDWtJm9LDzUQ57",
+    "notice_url": "https://www.instagram.com/p/DhDYOuAk-DZ/",
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "한양대학교",
+    "form_url": "https://forms.gle/GsntCF91cCzVrvkdA",
+    "notice_url": "https://www.instagram.com/p/DhDh4ViGBF_/",
+    "result_url": "https://www.instagram.com/hy_stu/p/DhKgmNnpBnd/",
+    "result_summary": "963명 참여 · 학생총회 연서명과 별도 집계",
+    "report_url": null
+   },
+   {
+    "school": "홍익대학교",
+    "form_url": "https://forms.gle/Vod42xrF3iGeuhdh8",
+    "notice_url": "https://www.instagram.com/p/DhFAdrfEpN2/",
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "DGIST",
+    "form_url": "https://forms.gle/2TxqxqwXa3qSf2BM9",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "GIST",
+    "form_url": "https://forms.gle/8mUSVbLmyW1gFEd68",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "KAIST",
+    "form_url": "https://forms.gle/T2nKVMbukPs671mQ8",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "KENTECH",
+    "form_url": "https://forms.gle/WLtAg2nkGTG6QJ8X9",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "POSTECH",
+    "form_url": "https://forms.cloud.microsoft/r/ZdRcAUaEvp",
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": null,
+    "report_url": null
+   },
+   {
+    "school": "UNIST",
+    "form_url": null,
+    "notice_url": null,
+    "result_url": null,
+    "result_summary": "공동행동 총의조사 참여 보도 · 대학별 응답 수 미확인",
+    "report_url": "https://www.educhang.co.kr/news/articleView.html?idxno=10613"
+   }
+  ]
+ },
+ "aggregates": {
+  "declaration_map": {
+   "title": "대학시국선언지도 (이준원)",
+   "url": "https://desinger-leejunwon.github.io/campus-declaration-map-2026/",
+   "updated": "2026-12-28 08:25 KST",
+   "schools_with_declarations": 179,
+   "declarations_excluding_anonymous": 365,
+   "assemblies_held_schools": 29,
+   "assemblies_scheduled_schools": 86,
+   "by_stance": {
+    "비판·우려": 304,
+    "지지": 45,
+    "그 밖": 16
+   },
+   "note": "학생 명의 선언이 한 건 이상 확인된 대학을 셈. 익명 선언 제외. 선언 건수는 대학 전체의 공식 입장을 뜻하지 않음.",
+   "checked": "2026-12-28"
+  },
+  "declaration_map_reported_1220": {
+   "title": "대학시국선언지도 집계 (노컷뉴스 2026-12-21 05:00 보도)",
+   "url": "https://www.nocutnews.co.kr/news/6624519",
+   "schools": 145,
+   "declarations": 328,
+   "by_stance": {
+    "비판·우려": 274,
+    "지지": 45,
+    "그 밖": 9
+   },
+   "by_stance_pct": {
+    "비판·우려": 83.5,
+    "지지": 13.7,
+    "그 밖": 2.7
+   },
+   "by_subject": {
+    "총학생회·중앙운영위원회": 130,
+    "학생 개인": 110,
+    "학생 일동·단체": 45,
+    "단과대학": 21,
+    "학과": 12,
+    "대학 간 공동": 9
+   },
+   "note": "익명 선언 제외 집계. 개인 명의 선언이 전체의 3분의 1을 넘음.",
+   "checked": "2026-12-28"
+  },
+  "ripkorea_archive": {
+   "title": "R.I.P Korea 시국선언문 아카이브",
+   "url": "https://ripkorea.com/statements/",
+   "updated": "2026-12-28",
+   "schools": 178,
+   "documents": 420,
+   "note": "학교명은 작성자 소속을 나타내며, 개인·학생단체·동문의 의견을 대학 전체의 공식 입장으로 인용하지 말 것.",
+   "checked": "2026-12-28 09:56 KST"
+  },
+  "other_movements": [
+   {
+    "title": "인천지역 대학 연대 파면 촉구 공동행동",
+    "date": "2026-12-22",
+    "region": "인천",
+    "schools": [
+     "인하대학교",
+     "인천대학교",
+     "경인여자대학교"
+    ],
+    "summary": "인하대·인천대·경인여대 학생 등 '인천지역 대학 연대'가 인천시청 앞에서 시국선언 기자회견을 열고 헌법재판소의 조희대 대법원장 즉각 파면을 촉구.",
+    "sources": [
+     {
+      "label": "파이낸셜뉴스·뉴스1 (2026-12-22)",
+      "url": "https://www.fnnews.com/news/202612221411378902",
+      "type": "news"
+     }
+    ]
+   },
+   {
+    "title": "대구·경북 지역 대학생·졸업생 1000인 서명운동",
+    "date": "2026-12-24",
+    "region": "대구",
+    "schools": [],
+    "summary": "대구·경북 지역 대학생과 졸업생들이 대구지법 앞에서 탄핵 찬성 1000인 서명운동에 돌입(뉴스토마토 2026-12-27 보도).",
+    "sources": [
+     {
+      "label": "뉴스토마토 (2026-12-27)",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325405",
+      "type": "news"
+     }
+    ]
+   }
+  ]
+ }
+}

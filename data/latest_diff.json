@@ -1,0 +1,32 @@
+{
+ "generated_at": "2026-12-28 10:15:29 KST",
+ "baseline_created": false,
+ "has_changes": false,
+ "changed_sources": [],
+ "checks": [
+  {
+   "key": "ripkorea_statements",
+   "url": "https://ripkorea.com/statements/",
+   "status": 200,
+   "sha256": "eb160c7805060bf7c38780a5c6c7a73a638794f278cd55ee903a88c99be32775",
+   "ok": true
+  },
+  {
+   "key": "ripkorea_records",
+   "url": "https://ripkorea.com/statements/records.json",
+   "status": 200,
+   "sha256": "2396f7e7014c55a63eba1b0c6149c7323c7329207e3d9b65bbc2dcedef475085",
+   "ok": true
+  },
+  {
+   "key": "declaration_map",
+   "url": "https://desinger-leejunwon.github.io/campus-declaration-map-2026/",
+   "status": 200,
+   "sha256": "f49942ec85f20e540b80c761348eb9b6bb3572bc9c9f5c651ca1a6a9926ab18b",
+   "ok": true
+  }
+ ],
+ "review_needed": [],
+ "changes": {},
+ "note": "변경된 행만 review_needed 에 나열됩니다. 전체 스냅샷은 data/.fetch_state.json 에 있습니다."
+}
