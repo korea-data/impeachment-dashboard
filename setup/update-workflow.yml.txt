@@ -1,0 +1,84 @@
+name: Update dashboard data & deploy
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 조희대 대법원장 탄핵소추 관련 대학별 현황판 — 자동 업데이트 + GitHub Pages 배포
+#
+#  * 6시간마다(UTC 00/06/12/18시 17분 = KST 03:17/09:17/15:17/21:17) 공개 집계 페이지를
+#    확인해 바뀐 행만 data/latest_diff.json 에 남기고 dist/ 를 다시 빌드합니다.
+#  * push 하면 검증·빌드 후 Pages 로 배포합니다.
+#  * 배포가 싫으면 이 파일을 지우거나 schedule 부분을 주석 처리하면 됩니다.
+#    (로컬에서 build_site.py 만 돌려도 동작에는 문제없습니다.)
+#  * 저장소 Settings → Pages → Build and deployment → Source 를 "GitHub Actions" 로 설정하세요.
+# ─────────────────────────────────────────────────────────────────────────────
+
+on:
+  schedule:
+    - cron: "17 0,6,12,18 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main", "master"]
+
+permissions:
+  contents: write      # data/·latest_diff.json 자동 커밋용
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  update-build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch updates, diff and rebuild
+        run: python3 scripts/fetch_updates.py --verbose
+
+      - name: Validate data
+        run: python3 scripts/validate_data.py
+
+      - name: Check whether anything changed
+        id: check
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          d = json.load(open("data/latest_diff.json", encoding="utf-8"))
+          print("changed=" + ("true" if d.get("has_changes") else "false"))
+          print("changed_sources=" + ",".join(d.get("changed_sources") or []))
+          PY
+
+      - name: Commit updated data (only when changed)
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ dist/
+          if git diff --cached --quiet; then
+            echo "커밋할 변경 없음"
+          else
+            git commit -m "chore: auto-update dashboard ($(date -u +%Y-%m-%dT%H:%MZ), changed: ${{ steps.check.outputs.changed_sources }})"
+            git push
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
