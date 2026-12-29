@@ -37,7 +37,7 @@ DATA_MUSE = ROOT / "data" / "external_muse.json"
 DIST_DIR = ROOT / "dist"
 TISTORY_TEMPLATE = ROOT / "tistory" / "post_template.md"
 
-DEFAULT_DASHBOARD_URL = "https://YOUR-GITHUB-USERNAME.github.io/impeachment-dashboard/"
+DEFAULT_DASHBOARD_URL = "https://korea-data.github.io/impeachment-dashboard/"
 KST = timezone(timedelta(hours=9))
 
 STAGES = ["총회의결", "의견취합", "시국선언", "연서명", "미진행"]
